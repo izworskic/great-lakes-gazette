@@ -103,14 +103,23 @@ jobs:
         run: |
           set -euo pipefail
           today="$(TZ=America/Detroit date +%F)"
-          for attempt in {1..6}; do
+          check='.brief.editorial.mode == "fact-ledger" and (.brief.headline | type == "string")'
+          # The pushed branch is the source of truth. raw.githubusercontent.com can
+          # keep serving a cached miss for several minutes after a new file lands,
+          # which used to mark good publishing days as failed.
+          git -C archive fetch --quiet --depth=1 origin gazette-data
+          if ! git -C archive show "FETCH_HEAD:data/issues/${today}.json" | jq -e --arg date "$today" "$check" >/dev/null; then
+            echo "::error::Edition for $today is not on the gazette-data branch"
+            exit 1
+          fi
+          echo "Edition for $today verified on gazette-data"
+          for attempt in $(seq 1 18); do
             if curl --fail --silent --show-error --max-time 15 \
               "https://raw.githubusercontent.com/izworskic/great-lakes-gazette/gazette-data/data/issues/${today}.json" \
-              | jq -e --arg date "$today" '.brief.editorial.mode == "fact-ledger" and (.brief.headline | type == "string")' >/dev/null; then
+              | jq -e "$check" >/dev/null; then
               echo "GitHub archive read-back verified for $today"
               exit 0
             fi
             sleep 10
           done
-          echo "::error::Edition commit not readable from GitHub"
-          exit 1
+          echo "::warning::raw.githubusercontent.com has not served $today yet; the site will pick it up when its cache expires"

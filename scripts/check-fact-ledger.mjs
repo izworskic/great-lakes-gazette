@@ -117,6 +117,26 @@ assert.throws(tamper(e => {
 assert.throws(tamper(e => { delete e.ledger; }), /no fact ledger/);
 console.log('Mechanical verifier rejects invented numbers, names and altered facts: PASS');
 
+// A ship whose name is also a port (BURNS HARBOR, INDIANA HARBOR) or sits inside
+// another ship's name must not fail the edition when it only appears in a printed
+// sentence's AIS destination field or inside the longer name. Seen in production
+// Nov 23 to Dec 4 2026, where it cost whole days of editions.
+const unprinted = (name) => ({ ...byName('AMERICAN CENTURY'), id: `test-${name}`, vessel: name, text: `${name}, upbound, was reported at Algonac at 6:08 a.m. ET.` });
+// Adding a ledger ship changes the printed vessel count, so update that count too.
+const addShip = (e, name) => {
+  const before = e.ledger.vessels.length;
+  e.ledger.vessels.push(unprinted(name));
+  e.deck = e.deck.replace(`${before} vessels`, `${before + 1} vessels`);
+  for (const sec of e.sections) sec.body = sec.body.replace(`held ${before} distinct`, `held ${before + 1} distinct`);
+};
+assert.doesNotThrow(tamper(e => { addShip(e, 'CONNEAUT'); }), 'A destination field that names an unprinted ship is not a mention');
+assert.doesNotThrow(tamper(e => { addShip(e, 'CENTURY'); e.tomorrow = 'Still ahead: AMERICAN CENTURY.'; }), 'A name inside a longer printed name is not a mention');
+assert.throws(tamper(e => { addShip(e, 'CONNEAUT'); e.headline = 'CONNEAUT Reported at Algonac'; }), /CONNEAUT appears without its ledger sentence/);
+// The tomorrow line only names a vessel whose ledger sentence is printed.
+const tomorrowShip = ledger.vessels.find(v => ed.tomorrow.startsWith(`Still ahead in BoatNerd's estimates: ${v.vessel} at`));
+if (tomorrowShip) assert.ok(ed.brief.includes(tomorrowShip.text), 'Tomorrow line names a vessel without its printed sentence');
+console.log('Vessel mention check ignores destination fields and longer names: PASS');
+
 // Fresh-source gate still blocks a thin edition, and the date must be today.
 await assert.rejects(buildLedgerEdition({ ...data, waterLevels: [] }, { now, publicationDate: pub, decide }), /Fresh-source gate failed/);
 await assert.rejects(buildLedgerEdition(data, { now, publicationDate: '2026-09-25', decide }), /current Michigan date/);

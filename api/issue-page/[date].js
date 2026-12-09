@@ -9,7 +9,7 @@ import { makeRedis, getDates, getIssue, getIssues } from '../../lib/store.js';
 import {
   SITE, AUTHOR, AUTHOR_URL, esc, stripDashes, paragraphs, longDate, shortDate,
   articleBodyHtml, DEPT_CSS,
-  headCommon, css, headerInterior, footerHtml, publishingNote,
+  headCommon, css, headerInterior, footerHtml, publishingNote, freighterWeeklyBlock,
 } from '../../lib/layout.js';
 import { topicsForIssue, topicSlugsForIssue, topicUrl } from '../../lib/topics.js';
 
@@ -143,6 +143,8 @@ ${headerInterior('')}
     <div class="spotlight-label">Vessel Spotlight</div>
     <div class="spotlight-text">${esc(spotlight)}</div>
   </div>` : ''}
+
+  ${freighterWeeklyBlock(issue.freighterWeekly)}
 
   <nav class="pn">
     ${prevDate ? `<a href="/issue/${prevDate}" rel="prev">&larr; Previous edition, ${esc(shortDate(prevDate))}</a>` : '<span></span>'}

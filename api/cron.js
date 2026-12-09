@@ -10,6 +10,7 @@ import { produceEdition } from '../lib/editor.js';
 import { michiganDateKey } from '../lib/dates.js';
 import { assessIssueHealth, assertPublishableIssue } from '../lib/source-health.js';
 import { topicSlugsForIssue } from '../lib/topics.js';
+import { fetchLatestFreighterWeekly } from '../lib/freighter-weekly.js';
 
 const SITE = 'https://gazette.chrisizworski.com';
 
@@ -119,11 +120,24 @@ export default async function handler(req, res) {
     });
     log.push(`[${ts()}] Fact-ledger edition verified: "${brief.headline}" (Issue ${brief.issueNumber}; lead chosen by ${brief.editorial.lead.chosenBy})`);
 
+    // The Listen block is a pointer to the Freighter Weekly episode, not a
+    // fact-ledger claim, so it rides on the payload beside the brief and the
+    // ledger checks never see it. A failed fetch must never block the edition.
+    let freighterWeekly = null;
+    try {
+      freighterWeekly = await fetchLatestFreighterWeekly();
+      log.push(freighterWeekly
+        ? `[${ts()}] Freighter Weekly attached: "${freighterWeekly.title}" (${freighterWeekly.date})`
+        : `[${ts()}] Freighter Weekly unavailable; edition publishes without the Listen block`);
+    } catch (e) {
+      log.push(`[${ts()}] Freighter Weekly fetch failed (non-fatal): ${e.message}`);
+    }
+
     // Redis is the public Gazette's source of truth. Save before optional
     // distribution work so an FVF draft failure can never erase the edition.
     // The run log is stored with the issue so the next failure or fallback is
     // visible after the fact instead of vanishing with the HTTP response.
-    const payload = { data, brief, generated_at: new Date().toISOString(), runLog: log };
+    const payload = { data, brief, generated_at: new Date().toISOString(), runLog: log, ...(freighterWeekly ? { freighterWeekly } : {}) };
     const health = assertPublishableIssue(payload, today);
     await saveIssue(r, today, payload);
     log.push(`[${ts()}] Edition staged for authenticated GitHub Actions archival on ${today}`);

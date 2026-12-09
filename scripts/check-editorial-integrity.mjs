@@ -84,3 +84,53 @@ const archivedBulletin = { editorial: { mode: 'source-bulletin', attempts: 0 } }
 assert.match(publishingNote(archivedBulletin), /Source bulletin/);
 assert.doesNotMatch(publishingNote(archivedBulletin), /AI-generated briefing/);
 console.log('Archived source-bulletin disclosure: PASS');
+
+// Freighter Weekly Listen block: renders the latest episode when the
+// edition carries it, and renders nothing for older editions that do not.
+const { freighterWeeklyWidget, freighterWeeklyBlock } = await import('../lib/layout.js');
+const { fetchLatestFreighterWeekly, normalizeFreighterWeeklyEpisode } = await import('../lib/freighter-weekly.js');
+const weeklyEpisode = {
+  title: 'Six Weeks Left on the Lakes',
+  date: '2026-12-06',
+  durationLabel: 'about 6 minutes',
+  description: 'Soo Locks close January 15 and reopen March 25.',
+  audio: 'https://chrisizworski.com/audio/freighter-weekly/2026-12-06-six-weeks-left-on-the-lakes.mp3',
+  transcript: 'https://chrisizworski.com/audio/freighter-weekly/2026-12-06-six-weeks-left-on-the-lakes-transcript.txt',
+  listenUrl: 'https://chrisizworski.com/great-lakes-freighter-tracking/',
+};
+const weeklyHome = renderHome({ dates: ['2026-12-08'], issuesMap: new Map([['2026-12-08', {
+  brief: { headline: 'An archived headline', brief: 'Archived body.', sections: [{ kicker: '', body: 'Archived body.' }] },
+  data: {},
+  freighterWeekly: weeklyEpisode,
+}]]) });
+assert.match(weeklyHome, /Listen/);
+assert.match(weeklyHome, /Six Weeks Left on the Lakes/);
+assert.match(weeklyHome, /href="https:\/\/chrisizworski\.com\/great-lakes-freighter-tracking\/"/);
+assert.match(weeklyHome, /Dec 6, 2026/);
+assert.doesNotMatch(staleHome, /Listen/);
+assert.equal(freighterWeeklyWidget(null), '');
+assert.equal(freighterWeeklyWidget({}), '');
+const weeklyBlock = freighterWeeklyBlock(weeklyEpisode);
+assert.match(weeklyBlock, /Listen: Great Lakes Freighter Weekly/);
+assert.match(weeklyBlock, /Six Weeks Left on the Lakes/);
+assert.equal(freighterWeeklyBlock(null), '');
+console.log('Freighter Weekly Listen block: PASS');
+
+// Episode manifest fetch: a good manifest yields the newest episode, a bad
+// one or a failed fetch yields null and never throws.
+const goodFetch = async () => ({ ok: true, json: async () => ([{
+  title: 'Six Weeks Left on the Lakes', date: '2026-12-06', durationLabel: 'about 6 minutes',
+  description: 'Soo Locks close January 15.',
+  audio: '/audio/freighter-weekly/2026-12-06-six-weeks-left-on-the-lakes.mp3',
+  transcript: '/audio/freighter-weekly/2026-12-06-six-weeks-left-on-the-lakes-transcript.txt',
+}]) });
+const fetched = await fetchLatestFreighterWeekly({ fetchImpl: goodFetch });
+assert.equal(fetched.title, 'Six Weeks Left on the Lakes');
+assert.equal(fetched.audio, 'https://chrisizworski.com/audio/freighter-weekly/2026-12-06-six-weeks-left-on-the-lakes.mp3');
+assert.equal(fetched.listenUrl, 'https://chrisizworski.com/great-lakes-freighter-tracking/');
+assert.equal(await fetchLatestFreighterWeekly({ fetchImpl: async () => ({ ok: true, json: async () => ([]) }) }), null);
+assert.equal(await fetchLatestFreighterWeekly({ fetchImpl: async () => { throw new Error('down'); } }), null);
+assert.equal(await fetchLatestFreighterWeekly({ fetchImpl: async () => ({ ok: false, status: 404 }) }), null);
+assert.equal(normalizeFreighterWeeklyEpisode({ title: 'No date', audio: '/audio/x.mp3' }), null);
+assert.equal(normalizeFreighterWeeklyEpisode({ title: 'T', date: '2026-12-06', audio: 'not-a-url' }), null);
+console.log('Freighter Weekly episode fetch: PASS');

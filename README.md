@@ -13,8 +13,9 @@ The server stages the issue and the workflow persists it on the gazette-data bra
 Public requests only read that archive. The same stored record powers the front page,
 permanent issue, full-text feeds and main-site cards.
 
-The editor ranks dated BoatNerd news, NWS bulletins, reports matched across consecutive
-editions and individual ship observations. NOAA station readings use Low Water Datum.
+The editor groups dated shipping news, NWS bulletins and ship reports by subject.
+One Anthropic request writes the lead and a second story. Another checks both against
+their evidence before publication. Local stories take over on a failed check or missing key. NOAA station readings use Low Water Datum.
 Ship reports are snapshots. Estimates cannot establish arrivals. [Publication details,
 photographs and recovery](docs/MORNING_EDITION.md).
 

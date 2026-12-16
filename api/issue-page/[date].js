@@ -5,6 +5,7 @@
 // renderer injected it raw and unsplit, which flattened every edition into
 // a single block.
 
+import { readingCopy, localStories } from '../../lib/newsroom.js';
 import { newspaper, hasLedger, paperHead, PAPER_STYLE } from '../../lib/newspaper.js';
 import { makeRedis, getDates, getIssue, getIssues } from '../../lib/store.js';
 import {
@@ -43,14 +44,15 @@ export function buildIssuePage(date, issue, nav) {
   const dateLong  = longDate(date);
   const dateShort = shortDate(date);
 
-  const briefObj  = issue.brief || {};
+  const briefObj  = readingCopy(issue.brief || {},nav?.prior);
   const modern = hasLedger(briefObj, date);
   const briefBody = (Array.isArray(briefObj.sections) && briefObj.sections.length)
     ? articleBodyHtml(briefObj)
     : paragraphs(briefObj.brief || briefObj.html || issue.html || '');
-  const headline  = stripDashes((briefObj.headline || issue.headline || `Daily Maritime Brief for ${dateShort}`).trim());
+  const readingLead = modern && !briefObj.stories && localStories(briefObj)[0];
+  const headline  = stripDashes((readingLead?.headline || briefObj.headline || issue.headline || `Daily Maritime Brief for ${dateShort}`).trim());
   const summary   = searchText(
-    briefObj.deck || briefObj.summary || briefObj.brief || issue.summary ||
+    readingLead?.deck || readingLead?.paragraphs?.[0] || briefObj.deck || briefObj.summary || briefObj.brief || issue.summary ||
       `The Great Lakes Gazette daily maritime brief by ${AUTHOR} for ${dateLong}.`,
     155,
   );
@@ -228,6 +230,7 @@ export default async function handler(req, res) {
           .slice(Math.max(0, idx - 45), Math.min(dates.length, idx + 46))
           .filter(d => d !== date);
         const m = await getIssues(r, candidates);
+        nav.prior = m.get(nav.prevDate)?.brief?.ledger;
         const nonSpecificTopics = new Set(['great-lakes-freighters', 'water-levels-marine-weather']);
         const currentTopics = new Set(topicSlugsForIssue(issue).filter(slug => !nonSpecificTopics.has(slug)));
         nav.related = currentTopics.size ? candidates

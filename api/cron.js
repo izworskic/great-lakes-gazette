@@ -102,7 +102,11 @@ export default async function handler(req, res) {
       recentEditions = dates.map(d => {
         const it = map.get(d);
         const b  = it && it.brief ? it.brief : {};
-        return { date: d, ledger: b.ledger, headline: b.headline || '', leadSubject: b.leadSubject || '', spotlight: b.spotlight || '' };
+        return {
+          date: d, ledger: b.ledger, headline: b.headline || '', leadSubject: b.leadSubject || '', spotlight: b.spotlight || '',
+          storySubjects: b.stories?.map(s => s.subject),
+          shipSections: b.stories?.filter(s => s.kind === 'ships').map(s => s.section),
+        };
       }).filter(e => e.headline);
     } catch (e) {
       log.push(`[${ts()}] Recent-edition lookup failed (writing without novelty context): ${e.message}`);
@@ -119,7 +123,7 @@ export default async function handler(req, res) {
       writeStory: process.env.GAZETTE_AI_STORIES !== 'off',
       decide: async ({ fallbackId }) => ({ mode: 'deterministic', choiceId: fallbackId, confidence: 1, reason: 'ranked source records' }),
     });
-    log.push(brief.feature ? 'Checked AI story included' : 'Verified source edition used');
+    log.push(brief.editorial.writer ? 'Two checked AI stories included' : 'Verified local stories used');
     log.push(`[${ts()}] Fact-ledger edition verified: "${brief.headline}" (Issue ${brief.issueNumber}; lead chosen by ${brief.editorial.lead.chosenBy})`);
 
     // The Listen block is a pointer to the Freighter Weekly episode, not a

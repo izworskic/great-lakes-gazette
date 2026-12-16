@@ -5,6 +5,7 @@
 // renderer injected it raw and unsplit, which flattened every edition into
 // a single block.
 
+import { newspaper, hasLedger, paperHead, PAPER_STYLE } from '../../lib/newspaper.js';
 import { makeRedis, getDates, getIssue, getIssues } from '../../lib/store.js';
 import {
   SITE, AUTHOR, AUTHOR_URL, esc, stripDashes, paragraphs, longDate, shortDate,
@@ -43,6 +44,7 @@ export function buildIssuePage(date, issue, nav) {
   const dateShort = shortDate(date);
 
   const briefObj  = issue.brief || {};
+  const modern = hasLedger(briefObj, date);
   const briefBody = (Array.isArray(briefObj.sections) && briefObj.sections.length)
     ? articleBodyHtml(briefObj)
     : paragraphs(briefObj.brief || briefObj.html || issue.html || '');
@@ -57,14 +59,15 @@ export function buildIssuePage(date, issue, nav) {
   const { prevDate, nextDate, related } = nav || {};
   const issueTopics = topicsForIssue(issue);
 
+  const published = modern ? briefObj.ledger.builtAt : date + 'T12:00:00Z';
   const schema = JSON.stringify({
     '@context': 'https://schema.org',
     '@graph': [{
       '@type': 'NewsArticle',
       headline,
       description: summary,
-      datePublished: date + 'T12:00:00Z',
-      dateModified: issue.corrected_at || date + 'T12:00:00Z',
+      datePublished: published,
+      dateModified: issue.corrected_at || published,
       author: {
         '@type': 'Person',
         '@id': 'https://chrisizworski.com/#person',
@@ -117,7 +120,7 @@ ${headCommon()}
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="article:author" content="${AUTHOR_URL}">
-<meta property="article:published_time" content="${date}T12:00:00Z">
+<meta property="article:published_time" content="${esc(published)}">
 <meta property="article:section" content="Maritime News">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@izworskic">
@@ -125,17 +128,18 @@ ${headCommon()}
 <meta name="twitter:title" content="${esc(headline)} | Great Lakes Gazette">
 <meta name="twitter:description" content="${esc(summary)}">
 <meta name="twitter:image" content="${SITE}/og-image.png">
-<script type="application/ld+json">${schema}</script>
-<style>${css()}${DEPT_CSS}${PAGE_CSS}</style>
+<script type="application/ld+json">${schema.replaceAll('<', '\\u003c')}</script>
+<style>${css()}${DEPT_CSS}${PAGE_CSS}</style>${PAPER_STYLE}
 </head><body>
-${headerInterior('')}
-<div class="wrap-narrow">
+${paperHead(date, briefObj.issueNumber, { ledger: modern })}
+<main class="paper">
+  ${modern ? newspaper(briefObj, { extras: freighterWeeklyBlock(issue.freighterWeekly) }) : `<div class="paper-copy legacy">
   <div class="breadcrumb"><a href="${AUTHOR_URL}">${AUTHOR}</a> &rsaquo; <a href="/">Great Lakes Gazette</a> &rsaquo; ${esc(dateLong)}</div>
   <div class="kicker">Vol. I &nbsp;&middot;&nbsp; ${esc(dateLong)}</div>
   <h1 class="headline">${esc(headline)}</h1>
   <div class="byline">Published by <a href="/chris-izworski">${AUTHOR}</a> &nbsp;&middot;&nbsp; Founder, Great Lakes Gazette &nbsp;&middot;&nbsp; ${esc(dateShort)}</div>
   ${publishingNote(briefObj)}
-  ${issueTopics.length ? `<nav class="topic-pills" aria-label="Topics in this edition">${issueTopics.map(topic => `<a class="topic-pill" href="${topicUrl(topic)}">${esc(topic.name)}</a>`).join('')}</nav>` : ''}
+
   ${briefObj.deck ? `<div class="deck">${esc(stripDashes(briefObj.deck))}</div>` : ''}
   <div class="brief dropcap">${briefBody}</div>
 
@@ -144,9 +148,10 @@ ${headerInterior('')}
     <div class="spotlight-text">${esc(spotlight)}</div>
   </div>` : ''}
 
-  ${freighterWeeklyBlock(issue.freighterWeekly)}
-
-  <nav class="pn">
+  ${freighterWeeklyBlock(issue.freighterWeekly)}</div>`}
+  <div class="paper-copy">
+  ${issueTopics.length ? `<nav class="topic-pills" aria-label="Topics in this edition">${issueTopics.map(topic => `<a class="topic-pill" href="${topicUrl(topic)}">${esc(topic.name)}</a>`).join('')}</nav>` : ''}
+  <nav class="turn" aria-label="Adjacent editions">
     ${prevDate ? `<a href="/issue/${prevDate}" rel="prev">&larr; Previous edition, ${esc(shortDate(prevDate))}</a>` : '<span></span>'}
     <span class="pn-spacer"></span>
     ${nextDate ? `<a href="/issue/${nextDate}" rel="next">Next edition, ${esc(shortDate(nextDate))} &rarr;</a>` : `<a href="/">Today's edition &rarr;</a>`}
@@ -170,7 +175,7 @@ ${headerInterior('')}
       <li><a href="https://freighterviewfarms.com" target="_blank" rel="noopener">Freighter View Farms</a><div class="also-by-desc">Seed-saving and Great Lakes-themed gardening blog.</div></li>
     </ul>
   </div>
-</div>
+</div></main>
 ${footerHtml()}
 </body></html>`;
 }

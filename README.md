@@ -1,6 +1,6 @@
 # Great Lakes Gazette
 
-**Daily automated maritime newsletter from the Great Lakes.**
+**A daily Great Lakes maritime newspaper.**
 
 Live at: [gazette.chrisizworski.com](https://gazette.chrisizworski.com)
 
@@ -8,17 +8,15 @@ Built and published by [Chris Izworski](https://chrisizworski.com) from Bay City
 
 ## What It Is
 
-The Great Lakes Gazette publishes automatically in the early Michigan morning. A Vercel cron and
-two timezone-aware GitHub Actions triggers make independent, duplicate-safe attempts. It pulls:
+The GitHub Actions publisher attempts one dated issue in the Michigan morning.
+The server stages the issue and the workflow persists it on the gazette-data branch.
+Public requests only read that archive. The same stored record powers the front page,
+permanent issue, full-text feeds and main-site cards.
 
-- **Live AIS vessel tracking** - ship movements through the Soo Locks and across all five lakes
-- **NOAA water levels** - daily readings from the Great Lakes buoy network
-- **NWS marine forecasts** - lake-by-lake weather and conditions
-- **Great Lakes Now** - environmental and conservation news
-
-The writing pipeline drafts, scores, and revises each edition. A deterministic calendar gate then
-checks the Bay City publication date and every explicit weekday/date pair before Redis can become
-the public source of truth. Source-health and live-edition checks run before distribution succeeds.
+The editor ranks dated BoatNerd news, NWS bulletins, reports matched across consecutive
+editions and individual ship observations. NOAA station readings use Low Water Datum.
+Ship reports are snapshots. Estimates cannot establish arrivals. [Publication details,
+photographs and recovery](docs/MORNING_EDITION.md).
 
 ## Automated Organic Growth Engine
 
@@ -36,22 +34,12 @@ scheduled job:
 The executable launch benchmark is stored in `benchmarks/gazette-growth.json` and enforced by
 `npm run benchmark:growth`. This is an internal release gate, not a public roadmap.
 
-## Navigation Season
-
-The Soo Locks open for the 2026 season on **March 25**. Full vessel reports begin in early April.
-
-## Tech Stack
-
-- Vercel (hosting + cron)
-- Upstash Redis (state/caching)
-- AI pipeline for daily brief generation
-- ~$0.20/month to operate
-
 ## Public API
 
 Public pages that need the newest stored edition should call `GET /api/latest`. It is read-only, cached, and does not require a credential.
 
-`/api/generate` and `/api/cron` are generation paths. They must remain server-only and protected by Vercel's `CRON_SECRET`; never place that value in browser code or a public repository.
+The compatibility route `/api/generate` reads an existing edition. Only the authenticated
+GitHub capture on `/api/cron` may prepare a new issue. Never put a secret in client code or source.
 
 ## Built By
 

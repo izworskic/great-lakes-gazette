@@ -86,8 +86,8 @@ const injected = await decideClosedSet({ task: 't', options: opts, fallbackId: i
 assert.equal(injected.choiceId, ids[0], 'An injection-dependent choice falls back');
 console.log('JEV closed-set, auth and injection gates: PASS');
 
-// Full edition, JEV choosing the second candidate.
-const decide = async ({ options }) => ({ mode: 'jev', choiceId: Object.keys(options)[1], confidence: 0.8 });
+// Full edition, JEV choosing from eligible candidates. A warning excludes ordinary traffic.
+const decide = async ({ options }) => ({ mode: 'jev', choiceId: Object.keys(options).at(-1), confidence: 0.8 });
 const log = [];
 const ed = await buildLedgerEdition(data, { now, publicationDate: pub, issueNumber: 145, decide, log });
 assert.equal(ed.editorial.mode, 'fact-ledger');

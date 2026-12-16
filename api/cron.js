@@ -1,5 +1,5 @@
 // Daily cron - early Michigan morning (schedules set in vercel.json and GitHub Actions).
-// Scrapes current maritime sources, generates the edition, and writes it to Redis.
+// Scrapes current maritime sources, generates the edition, and stages it for the GitHub archive writer.
 // Duplicate-safe retries repair an unhealthy issue in place instead of publishing a second one.
 // Protected by CRON_SECRET - Vercel injects this header automatically on cron calls.
 
@@ -52,7 +52,7 @@ export default async function handler(req, res) {
   async function publish() {
   try {
     log.push(`[${ts()}] Cron starting - Great Lakes Gazette daily run (${today})`);
-    if (!r) throw new Error('Redis is required to publish the Gazette');
+    if (!r) throw new Error('Archive access is required to publish the Gazette');
 
     const existing = await getIssue(r, today);
     const existingHealth = assessIssueHealth(existing, today);
@@ -102,7 +102,7 @@ export default async function handler(req, res) {
       recentEditions = dates.map(d => {
         const it = map.get(d);
         const b  = it && it.brief ? it.brief : {};
-        return { date: d, headline: b.headline || '', leadSubject: b.leadSubject || '', spotlight: b.spotlight || '' };
+        return { date: d, ledger: b.ledger, headline: b.headline || '', leadSubject: b.leadSubject || '', spotlight: b.spotlight || '' };
       }).filter(e => e.headline);
     } catch (e) {
       log.push(`[${ts()}] Recent-edition lookup failed (writing without novelty context): ${e.message}`);
@@ -114,10 +114,12 @@ export default async function handler(req, res) {
       recentEditions,
       log,
       publicationDate: today,
-      // Free-mode Gazette never contacts JEV or Anthropic. The highest-ranked
-      // already-verified ledger item leads deterministically.
-      decide: async ({ fallbackId }) => ({ mode: 'deterministic', choiceId: fallbackId, confidence: 1, reason: 'cost-free scheduled edition' }),
+      // No model call for ranking. Try one draft and one check only after
+      // the fallback has passed. No key, or opt-out, means ledger only.
+      writeStory: process.env.GAZETTE_AI_STORIES !== 'off',
+      decide: async ({ fallbackId }) => ({ mode: 'deterministic', choiceId: fallbackId, confidence: 1, reason: 'ranked source records' }),
     });
+    log.push(brief.feature ? 'Checked AI story included' : 'Verified source edition used');
     log.push(`[${ts()}] Fact-ledger edition verified: "${brief.headline}" (Issue ${brief.issueNumber}; lead chosen by ${brief.editorial.lead.chosenBy})`);
 
     // The Listen block is a pointer to the Freighter Weekly episode, not a
@@ -133,7 +135,7 @@ export default async function handler(req, res) {
       log.push(`[${ts()}] Freighter Weekly fetch failed (non-fatal): ${e.message}`);
     }
 
-    // Redis is the public Gazette's source of truth. Save before optional
+    // Stage the edition for the GitHub archive writer before optional
     // distribution work so an FVF draft failure can never erase the edition.
     // The run log is stored with the issue so the next failure or fallback is
     // visible after the fact instead of vanishing with the HTTP response.

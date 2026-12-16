@@ -189,6 +189,16 @@ const different=structuredClone(priorTwo);
 different.vessels[1].direction='Upbound';
 assert.doesNotMatch(localStories(readingCopy(older,different))[0].headline,/Hours apart/);
 assert.doesNotMatch(home(reading),/Read the report on BoatNerd/);
+const detroit = ['FIRST LAKER','SECOND LAKER','THIRD LAKER','FOURTH LAKER'].map((name,i)=>({
+  ...vessel,name,location:'Dossin Museum / Detroit',timestamp:'12-16-2026 05:'+String(10+i*10),eta:''
+}));
+const cluster=await assemble({aisPassages:data.aisPassages.map((p,i)=>i?p:{...p,vessels:detroit})});
+const account=localStories(cluster)[0];
+assert.match(account.headline,/Four names, one direction at the Dossin Museum in Detroit/);
+assert.match(account.paragraphs[0],/10 minutes later/);
+const mixed=structuredClone(cluster);
+mixed.ledger.vessels[1].direction='Upbound';
+assert.doesNotMatch(localStories(mixed)[0].headline,/Four names/);
 const original=globalThis.fetch;
 try{
  globalThis.fetch=async url=>{if(url.includes('2026-12-15'))throw Error('Synthetic unavailable record');return {ok:true,json:async()=>issue}};

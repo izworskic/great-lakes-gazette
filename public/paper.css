@@ -12,7 +12,7 @@ summary{cursor:pointer}
 .folio-line,.paper-nav,.section-tag,.turn,.note-line{display:flex;align-items:center;flex-wrap:wrap;gap:5px 16px}
 .folio-line,.section-tag,.turn,.note-line{justify-content:space-between}
 .folio-line,.eyebrow,.smallprint,.section-tag,.folio-no{font-size:12px;line-height:1.45;letter-spacing:.11em;font-weight:700;text-transform:uppercase}
-.folio-line{border-top:4px solid var(--ink);border-bottom:1px solid var(--rule);padding:9px 0}
+.folio-line{border-bottom:1px solid var(--rule);padding:9px 0}
 .nameplate a,.paper-nav a,.paper .story a.title-link,.port summary,.lake summary{color:inherit;text-decoration:none}
 .nameplate a:hover,.story .title-link:hover,.port summary:hover,.lake summary:hover{color:var(--rust)}
 .paper-nav{border-block:4px double var(--ink);border-bottom-width:1px;justify-content:center;gap:0 28px;font-size:15px;font-weight:600}
@@ -176,6 +176,7 @@ summary::-webkit-details-marker{display:none}
  .paper .story .credit{font-size:14px}
 }
 @media print{
+ .folio-line{border-top:4px solid var(--ink)}
  .paper-nav,.departments,.turn,.about-strip,.recent,.site-footer,script{display:none}
  .paper,.paper-head{width:100%}
  .front-page{display:grid;grid-template-columns:2fr 1fr}

@@ -102,7 +102,11 @@ export default async function handler(req, res) {
       recentEditions = dates.map(d => {
         const it = map.get(d);
         const b  = it && it.brief ? it.brief : {};
-        return { date: d, ledger: b.ledger, storySubjects: b.stories?.map(s => s.subject), headline: b.headline || '', leadSubject: b.leadSubject || '', spotlight: b.spotlight || '' };
+        return {
+          date: d, ledger: b.ledger, headline: b.headline || '', leadSubject: b.leadSubject || '', spotlight: b.spotlight || '',
+          storySubjects: b.stories?.map(s => s.subject),
+          shipSections: b.stories?.filter(s => s.kind === 'ships').map(s => s.section),
+        };
       }).filter(e => e.headline);
     } catch (e) {
       log.push(`[${ts()}] Recent-edition lookup failed (writing without novelty context): ${e.message}`);

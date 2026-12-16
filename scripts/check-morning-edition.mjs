@@ -194,11 +194,11 @@ const detroit = ['FIRST LAKER','SECOND LAKER','THIRD LAKER','FOURTH LAKER'].map(
 }));
 const cluster=await assemble({aisPassages:data.aisPassages.map((p,i)=>i?p:{...p,vessels:detroit})});
 const account=localStories(cluster)[0];
-assert.match(account.headline,/Four names, one direction at the Dossin Museum in Detroit/);
+assert.match(account.headline,/First Laker opens a run of four downbound reports at the Dossin Museum in Detroit/);
 assert.match(account.paragraphs[0],/10 minutes later/);
 const mixed=structuredClone(cluster);
 mixed.ledger.vessels[1].direction='Upbound';
-assert.doesNotMatch(localStories(mixed)[0].headline,/Four names/);
+assert.doesNotMatch(localStories(mixed)[0].headline,/a run of four/);
 const original=globalThis.fetch;
 try{
  globalThis.fetch=async url=>{if(url.includes('2026-12-15'))throw Error('Synthetic unavailable record');return {ok:true,json:async()=>issue}};

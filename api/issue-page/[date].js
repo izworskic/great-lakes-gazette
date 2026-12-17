@@ -134,7 +134,7 @@ ${headCommon()}
 <script type="application/ld+json">${schema.replaceAll('<', '\\u003c')}</script>
 <style>${css()}${DEPT_CSS}${PAGE_CSS}</style>${PAPER_STYLE}
 </head><body>
-${paperHead(date, briefObj.issueNumber, { ledger: modern, second: stories.length > 1 })}
+${paperHead(date, briefObj.issueNumber, { ledger: modern })}
 <main class="paper">
   ${modern ? newspaper(briefObj, { stories, extras: freighterWeeklyBlock(issue.freighterWeekly) }) : `<div class="paper-copy legacy">
   <div class="breadcrumb"><a href="${AUTHOR_URL}">${AUTHOR}</a> &rsaquo; <a href="/">Great Lakes Gazette</a> &rsaquo; ${esc(dateLong)}</div>

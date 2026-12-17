@@ -35,6 +35,13 @@ scheduled job:
 The executable launch benchmark is stored in `benchmarks/gazette-growth.json` and enforced by
 `npm run benchmark:growth`. This is an internal release gate, not a public roadmap.
 
+## Shared navigation
+
+The Gazette serves the main site's header, stylesheet and menu script locally.
+To pick up a navigation change, run `node scripts/sync-site-navigation.mjs /path/to/chrisizworski-com` from this repository using a trusted checkout of the main site, then run `npm test`.
+The script renders the shared header and points its links to chrisizworski.com.
+Keep the Gazette masthead and edition links on the Gazette domain.
+
 ## Public API
 
 Public pages that need the newest stored edition should call `GET /api/latest`. It is read-only, cached, and does not require a credential.

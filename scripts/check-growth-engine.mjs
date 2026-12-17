@@ -218,6 +218,27 @@ const authorHtml = buildAuthorPage([{ date: dates[0], headline: broadIssue.brief
 assert.match(authorHtml, /<title>Chris Izworski \| Great Lakes Gazette Author<\/title>/);
 assert.match(authorHtml, /https:\/\/chrisizworski\.com\/#person/);
 
+// Gazette routes live on a different host. Only the site menu should send
+// readers to the platform. Keep the local edition links in a separate nav.
+for (const html of [homeHtml,issueHtml,indexHtml,topicHtml,archiveHtml,authorHtml]) {
+  assert.equal(html.match(/id="ci-nav"/g)?.length, 1);
+  assert.ok(html.includes('<link rel="stylesheet" href="/assets/site-navigation.css">'));
+  assert.ok(html.includes('<script defer src="/assets/site-navigation.js"></script>'));
+  const header = html.match(/<body>\s*(<header id="ci-nav"[^]*?<\/header>)/)?.[1];
+  assert.ok(header?.includes('aria-label="Site"'));
+  assert.match(header, /Chris Izworski[^]*?>Tools<[^]*?>Guides<[^]*?<details><summary>Menu<\/summary>/);
+  const links = [...header.matchAll(/href="([^"]+)"/g)].map(m=>m[1]);
+  assert.ok(links.every(link=>link.startsWith('https://chrisizworski.com/')));
+  for (const path of ['', 'tools/', 'guides/', 'great-lakes/', 'great-lakes-gazette/']) {
+    assert.ok(links.includes('https://chrisizworski.com/' + path));
+  }
+  assert.match(html, /<nav[^>]*aria-label="Gazette"[^>]*>[^]*?href="\/archive"/);
+}
+for (const ext of ['css','js']) {
+  const asset = readFileSync(new URL('../public/assets/site-navigation.' + ext, import.meta.url), 'utf8');
+  assert.ok(asset.includes('#ci-nav'));
+}
+
 const standard = renderStandardSitemap({ dates, issuesMap, today: dates[0] });
 assert.doesNotMatch(standard, /xmlns:news/);
 assert.match(standard, /<loc>https:\/\/gazette\.chrisizworski\.com\/topics<\/loc>/);

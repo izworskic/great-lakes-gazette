@@ -5,7 +5,7 @@
 // renderer injected it raw and unsplit, which flattened every edition into
 // a single block.
 
-import { readingCopy, localStories } from '../../lib/newsroom.js';
+import { readingCopy, frontStories } from '../../lib/newsroom.js';
 import { newspaper, hasLedger, paperHead, PAPER_STYLE } from '../../lib/newspaper.js';
 import { makeRedis, getDates, getIssue, getIssues } from '../../lib/store.js';
 import {
@@ -13,7 +13,7 @@ import {
   articleBodyHtml, DEPT_CSS,
   headCommon, css, headerInterior, footerHtml, publishingNote, freighterWeeklyBlock,
 } from '../../lib/layout.js';
-import { topicsForIssue, topicSlugsForIssue, topicUrl } from '../../lib/topics.js';
+import { topicsForIssue, topicSlugsForIssue, topicUrl, storiesOn } from '../../lib/topics.js';
 
 const PAGE_CSS = `
 .also-by{margin-top:32px;padding-top:24px;border-top:1px solid var(--ink-4)}
@@ -49,7 +49,8 @@ export function buildIssuePage(date, issue, nav) {
   const briefBody = (Array.isArray(briefObj.sections) && briefObj.sections.length)
     ? articleBodyHtml(briefObj)
     : paragraphs(briefObj.brief || briefObj.html || issue.html || '');
-  const readingLead = modern && !briefObj.stories && localStories(briefObj)[0];
+  const stories = modern ? frontStories(briefObj) : [];
+  const readingLead = stories[0];
   const headline  = stripDashes((readingLead?.headline || briefObj.headline || issue.headline || `Daily Maritime Brief for ${dateShort}`).trim());
   const summary   = searchText(
     readingLead?.deck || readingLead?.paragraphs?.[0] || briefObj.deck || briefObj.summary || briefObj.brief || issue.summary ||
@@ -59,7 +60,7 @@ export function buildIssuePage(date, issue, nav) {
   const searchTitle = issueSearchTitle(headline);
   const spotlight = briefObj.spotlight && briefObj.spotlight !== 'none' ? stripDashes(briefObj.spotlight) : null;
   const { prevDate, nextDate, related } = nav || {};
-  const issueTopics = topicsForIssue(issue);
+  const issueTopics = topicsForIssue(issue,nav?.prior);
 
   const published = modern ? briefObj.ledger.builtAt : date + 'T12:00:00Z';
   const schema = JSON.stringify({
@@ -133,9 +134,9 @@ ${headCommon()}
 <script type="application/ld+json">${schema.replaceAll('<', '\\u003c')}</script>
 <style>${css()}${DEPT_CSS}${PAGE_CSS}</style>${PAPER_STYLE}
 </head><body>
-${paperHead(date, briefObj.issueNumber, { ledger: modern })}
+${paperHead(date, briefObj.issueNumber, { ledger: modern, second: stories.length > 1 })}
 <main class="paper">
-  ${modern ? newspaper(briefObj, { extras: freighterWeeklyBlock(issue.freighterWeekly) }) : `<div class="paper-copy legacy">
+  ${modern ? newspaper(briefObj, { stories, extras: freighterWeeklyBlock(issue.freighterWeekly) }) : `<div class="paper-copy legacy">
   <div class="breadcrumb"><a href="${AUTHOR_URL}">${AUTHOR}</a> &rsaquo; <a href="/">Great Lakes Gazette</a> &rsaquo; ${esc(dateLong)}</div>
   <div class="kicker">Vol. I &nbsp;&middot;&nbsp; ${esc(dateLong)}</div>
   <h1 class="headline">${esc(headline)}</h1>
@@ -161,7 +162,7 @@ ${paperHead(date, briefObj.issueNumber, { ledger: modern })}
 
   ${related && related.length ? `<div class="related-issues">
     <div class="section-label">Related Great Lakes Shipping Editions</div>
-    ${related.map(n => `<div class="r-item"><span class="r-date">${esc(longDate(n.date))}</span><a class="r-head" href="/issue/${n.date}">${esc(n.headline || 'Daily Maritime Brief')}</a></div>`).join('\n    ')}
+    ${related.map(n => `<div class="r-item"><span class="r-date">${esc(longDate(n.date))}</span><a class="r-head" href="/issue/${n.date}${n.anchor || ''}">${esc(stripDashes(n.headline || 'Daily Maritime Brief'))}</a></div>`).join('\n    ')}
   </div>` : ''}
 
   <div class="author-bio">
@@ -230,19 +231,20 @@ export default async function handler(req, res) {
           .slice(Math.max(0, idx - 45), Math.min(dates.length, idx + 46))
           .filter(d => d !== date);
         const m = await getIssues(r, candidates);
+        m.set(date, issue);
         nav.prior = m.get(nav.prevDate)?.brief?.ledger;
         const nonSpecificTopics = new Set(['great-lakes-freighters', 'water-levels-marine-weather']);
-        const currentTopics = new Set(topicSlugsForIssue(issue).filter(slug => !nonSpecificTopics.has(slug)));
+        const currentTopics = new Set(topicSlugsForIssue(issue, nav.prior).filter(slug => !nonSpecificTopics.has(slug)));
         nav.related = currentTopics.size ? candidates
           .map(candidateDate => {
-            const candidate = m.get(candidateDate);
-            const sharedTopics = candidate
-              ? topicSlugsForIssue(candidate).filter(slug => currentTopics.has(slug)).length
-              : 0;
+            const [match] = storiesOn(candidateDate, m).map(story => ({
+              ...story, sharedTopics:story.topics.filter(t=>currentTopics.has(t.slug)).length,
+            })).sort((a,b)=>b.sharedTopics-a.sharedTopics);
             return {
               date: candidateDate,
-              headline: candidate?.brief ? stripDashes(candidate.brief.headline || '') : '',
-              sharedTopics,
+              headline: match?.headline || '',
+              anchor: match?.anchor,
+              sharedTopics: match?.sharedTopics || 0,
               distance: Math.abs(Date.parse(`${candidateDate}T12:00:00Z`) - Date.parse(`${date}T12:00:00Z`)),
             };
           })

@@ -1,3 +1,8 @@
+import { collectTopicEditions, renderTopicIndex, renderTopicPage } from '../lib/routes/topic.js';
+import { editionList, topicBySlug } from '../lib/topics.js';
+import { renderArchive } from '../lib/routes/archive.js';
+import { buildPage } from '../lib/routes/chris-izworski.js';
+import { selectRows } from '../public/listings.js';
 import assert from 'node:assert/strict';
 import { parseBoatNerdTime, vesselFacts, buildLedger } from '../lib/fact-ledger.js';
 import { buildLedgerEdition, verifyMorningEdition } from '../lib/ledger-edition.js';
@@ -206,3 +211,61 @@ try{
  assert.equal(result.size,1);assert.ok(result.has(date));
 }finally{globalThis.fetch=original}
 console.log('Bounded draft, separate fact check, rejection, fallback, feeds and partial archive passed.');
+
+// Stories must match the individual articles readers can actually open,
+// even when the two stories in one issue cover different waters.
+const checked = collectTopicEditions([date, date], new Map([[date,issue]]));
+assert.deepEqual(checked.all.map(s=>s.headline),stories.map(s=>s.headline));
+assert.deepEqual(checked['great-lakes-freighters'].map(s=>s.anchor),['#lead','#second']);
+assert.deepEqual(checked['lake-huron-shipping'].map(s=>s.anchor),['#second']);
+assert.equal(checked['lake-erie-shipping'].length,0,'Ignore the next watch point');
+const single = {...featured,stories:[featured.stories[0]]};
+assert.doesNotMatch(home(single),/href="#second"/);
+assert.doesNotMatch(buildIssuePage(date,{brief:single},{}),/href="#second"/);
+assert.equal(checked['water-levels-marine-weather'].length,0,'Routine forecasts cannot file both stories');
+const withHistory = new Map([[date,{brief:older}],['2026-12-15',{brief:{ledger:priorTwo}}]]);
+const old = collectTopicEditions([date],withHistory);
+assert.equal(old.all[0].headline,localStories(reading)[0].headline);
+assert.equal(old['soo-locks'][0].anchor,'#lead');
+assert.equal(old['lake-huron-shipping'][0].anchor,'#lead');
+assert.equal(older.ledger.pairs,undefined,'Archive reads are immutable');
+const split = structuredClone(featured);
+split.stories = [localStories(reading)[0],{...account,id:'v-detroit',headline:'Alpena passes the Dossin Museum in Detroit'}];
+split.ledger.vessels.push({id:'v-detroit',location:'Dossin Museum / Detroit',vessel:'ALPENA'});
+const records = new Map([[date,{brief:split}],['2026-11-30',{brief:{headline:'A ship in Cleveland',brief:'A ship in Cleveland.'}}]]);
+const keys = ['2026-11-30','2026-12-01',date,date];
+const filed = collectTopicEditions(keys,records);
+assert.deepEqual(filed.all.map(s=>s.date+s.anchor),[date+'#lead',date+'#second','2026-11-30']);
+assert.deepEqual(filed['lake-huron-shipping'].map(s=>s.anchor),['#lead'],'Alpena is the ship here');
+const erie = renderTopicPage(topicBySlug('lake-erie-shipping'),[...filed['lake-erie-shipping']].reverse());
+assert.ok(erie.includes('href="/issue/'+date+'#second">'+split.stories[1].headline+'</a>'));
+assert.ok(erie.includes('"url":"https://gazette.chrisizworski.com/issue/'+date+'#second"'));
+assert.ok(!erie.includes(split.stories[0].headline));
+const editions = editionList(keys,records);
+assert.equal(editions.length,2);
+assert.equal(editions[0].second,split.stories[1].headline);
+const archive = renderArchive(editions);
+assert.match(archive,/data-month="2026-12">December 2026/);
+assert.match(archive,/data-month="2026-11">November 2026/);
+for(const html of [archive,erie,renderTopicIndex(filed),buildPage(editions)]){
+  assert.match(html,/type="search"/);
+  assert.match(html,/type="module" src="\/listings.js"/);
+  assert.ok(html.indexOf('data-date="'+date+'"')<html.indexOf('data-date="2026-11-30"'));
+  for(const key of ['newest','oldest','az','za']) assert.ok(html.includes('value="'+key+'"'));
+}
+const rows = [
+  {date,index:0,title:'Two ships at Algonac',text:'two ships at algonac'},
+  {date,index:1,title:'Alpena passes Detroit',text:'alpena passes detroit'},
+  {date:'2026-12-12',index:2,title:'Gale warning',text:'detroit december 12 2026 waves 16 feet'},
+];
+const order = (query,sort) => selectRows(rows,query,sort).visible.map(r=>r.index);
+assert.deepEqual(order('','newest'),[0,1,2]);
+assert.deepEqual(order('','oldest'),[2,0,1]);
+assert.deepEqual(order('','az'),[1,2,0]);
+assert.deepEqual(order('','za'),[0,2,1]);
+assert.deepEqual(order('DETRÓIT','oldest'),[2,1]);
+assert.deepEqual(order('nowhere','oldest'),[]);
+for (const q of ['2026-12-16','12/16','12/16/2026','December 16, 2026','Dec. 16']) {
+  assert.deepEqual(order(q+' Detroit','oldest'),[1],q);
+}
+console.log('Story-level filing, dated links, complete archive, search and sorting passed.');

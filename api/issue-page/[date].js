@@ -34,7 +34,11 @@ function searchText(value, maxLength) {
   return text.slice(0, maxLength - 3).replace(/\s+\S*$/, '').trim() + '...';
 }
 
-export function issueSearchTitle(headline) {
+export function issueSearchTitle(headline, editionDate) {
+  if (editionDate) {
+    const suffix = ` | ${shortDate(editionDate)}`;
+    return searchText(headline, 60 - suffix.length) + suffix;
+  }
   const clean = searchText(headline, 60);
   const branded = `${clean} | Great Lakes Gazette`;
   return branded.length <= 60 ? branded : clean;
@@ -57,7 +61,7 @@ export function buildIssuePage(date, issue, nav) {
       `The Great Lakes Gazette daily maritime brief by ${AUTHOR} for ${dateLong}.`,
     155,
   );
-  const searchTitle = issueSearchTitle(headline);
+  const searchTitle = issueSearchTitle(headline, date);
   const spotlight = briefObj.spotlight && briefObj.spotlight !== 'none' ? stripDashes(briefObj.spotlight) : null;
   const { prevDate, nextDate, related } = nav || {};
   const issueTopics = topicsForIssue(issue,nav?.prior);

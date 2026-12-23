@@ -219,6 +219,14 @@ assert.deepEqual(checked.all.map(s=>s.headline),stories.map(s=>s.headline));
 assert.deepEqual(checked['great-lakes-freighters'].map(s=>s.anchor),['#lead','#second']);
 assert.deepEqual(checked['lake-huron-shipping'].map(s=>s.anchor),['#second']);
 assert.equal(checked['lake-erie-shipping'].length,0,'Ignore the next watch point');
+// The second article keeps its permalink without a numbered masthead shortcut.
+for (const page of [home(featured), buildIssuePage(date, issue, {})]) {
+  const nav = page.match(/<nav class="paper-nav"[^>]*>([\s\S]*?)<\/nav>/)[1];
+  assert.doesNotMatch(nav, /#second|Story 2|Second story/i);
+  assert.match(nav, /href="\/topics">Sections<\/a>/);
+  assert.match(page, /<article class="story" id="second"/);
+}
+assert.ok(home(featured).includes('href="/issue/'+date+'#second"'));
 const single = {...featured,stories:[featured.stories[0]]};
 assert.doesNotMatch(home(single),/href="#second"/);
 assert.doesNotMatch(buildIssuePage(date,{brief:single},{}),/href="#second"/);

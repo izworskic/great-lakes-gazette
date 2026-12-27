@@ -1,0 +1,2693 @@
+{
+  "data": {
+    "portReports": [],
+    "shippingNews": [
+      {
+        "postTitle": "Ship Traffic Resumes; Soo Sees Last Upbound Saltie of the Season",
+        "date": "2026-12-27T01:11:06",
+        "publishedAt": "2026-12-27T01:11:06.000Z",
+        "url": "https://www.boatnerd.com/news/ship-traffic-resumes-soo-sees-last-upbound-saltie-of-the-season/",
+        "stories": [
+          {
+            "headline": "",
+            "body": "SAULT STE. MARIE, MI – Vessel traffic resumed on the northern Great Lakes Saturday after most vessels spent two days at anchor due to high winds. At the Soo, upbound traffic included Burns Harbor, Northern Venture and Miedwe. The latter was headed for the Algoma Export dock to unload what is believed to be a cargo of pig iron. She is likely the last upbound saltie of the season. Polsteam feetmate Gardno departed the Export Dock and dropped the hook for the night in the Waiska Bay anchorage. Manitowoc remained anchored off Bay Mills Saturday with a Marquette destination shown on AIS. Know Your "
+          }
+        ]
+      },
+      {
+        "postTitle": "Lake Erie Ports – December 26",
+        "date": "2026-12-27T01:04:39",
+        "publishedAt": "2026-12-27T01:04:39.000Z",
+        "url": "https://www.boatnerd.com/uncategorized/lake-erie-ports-december-26/",
+        "stories": [
+          {
+            "headline": "",
+            "body": "Monroe, MI: New York/Double Skin 509A is still unloading at Michigan Paving. Toledo, OH: Albert/Margaret departed for Cheboygan. Arrivals were Evans Spirit to Midwest Terminals, Olive L. Moore/Menominee to CSX and Lee A. Tregurtha was a late night arrival to Torco. In port are Victory/Maumee at CSX, Federal Lexi Rose at The Andersons and Federal Sakura at Kuhlmans. Marblehead, OH: Dorothy Ann/Pathfinder arrived to load at Amrize. Sandusky, OH: Departing were Dorothy Ann/Pathfinder for Marblehead and Clyde S. VanEnkevort/Erie Trader for Fairport Harbor. Cleveland, OH: McKeil Spirit arrived to u"
+          }
+        ]
+      },
+      {
+        "postTitle": "Lake Erie Ports – December 25",
+        "date": "2026-12-26T01:35:33",
+        "publishedAt": "2026-12-26T01:35:33.000Z",
+        "url": "https://www.boatnerd.com/noteworthy-passages/lake-erie-ports-december-25/",
+        "stories": [
+          {
+            "headline": "",
+            "body": "Monroe, MI: - New York/Double Skin 509A is unloading at Michigan Paving. Toledo, OH: - Victory/Maumee arrived at Torco. - In port are Albert/Margaret Federal Lexi Rose and Federal Sakura. Sandusky, OH: - Dorothy Ann/Pathfinder and Clyde S. VanEnkevort/Erie Trader are anchored off of Cedar Point. Cleveland, OH: - Sam Laud American Courage are both on the shuttles. Port Colborne, ON: - In port are Algocanada and Algoberta. - McAsphalt Advantage i s at the anchorage. Nanticoke, ON: - Algoma Bear, Algonova, Whitefish Bay, CSL Laurentien, Algoma Equinox and Rt. Hon. Paul J. Martin are all at the Po"
+          }
+        ]
+      },
+      {
+        "postTitle": "Lake Erie Ports – December 24",
+        "date": "2026-12-25T04:02:58",
+        "publishedAt": "2026-12-25T04:02:58.000Z",
+        "url": "https://www.boatnerd.com/noteworthy-passages/lake-erie-ports-december-24/",
+        "stories": [
+          {
+            "headline": "",
+            "body": "Monroe, MI: - New York/Double Skin 509A is currently unloading at Michigan Paving. • Toledo, OH: - Joyce L. VanEnkevort/Great Lakes Trader has departed for Duluth. - Albert/Margaret, Federal Lexi Rose, and Federal Sakura remain in port. • Marblehead, OH: - Clyde S. VanEnkevort/Erie Trader loaded for Fairport Harbor and is currently at anchor off Cedar Point. • Lorain, OH: - Dorothy Ann/Pathfinder departed for Marblehead and is also at anchor off Cedar Point. • Cleveland, OH: - Sam Laud and American Courage are both currently running shuttles. • Port Colborne, ON: - Algocanada and Algoberta are"
+          }
+        ]
+      },
+      {
+        "postTitle": "Arthur M. Anderson’s 5-year survey Attracts Shipyard Spectators",
+        "date": "2026-12-24T03:18:56",
+        "publishedAt": "2026-12-24T03:18:56.000Z",
+        "url": "https://www.boatnerd.com/news/arthur-m-andersons-5-year-survey-attracts-shipyard-spectators/",
+        "stories": [
+          {
+            "headline": "",
+            "body": "Arthur M. Anderson at Ironhead Marine. [Toledo Balde - David Patch] TOLEDO, OH – The Toledo Shipyard isn’t a place that normally gets a lot of attention from Great Lakes shipping aficionados. But that changed early this month when the most famous ship still sailing the lakes — the SS Arthur M. Anderson — came in for inspection and maintenance after sitting idle for two years. “We’ve had a lot of interest in it. We’ve had people calling from Maine, New York, Pennsylvania,” said Tony LaMantia, owner of Ironhead Marine, which operates the shipyard owned by the Toledo-Lucas County Port Authority. "
+          }
+        ]
+      }
+    ],
+    "aisPassages": [
+      {
+        "port": "Soo Locks",
+        "portId": "12",
+        "vessels": [
+          {
+            "name": "PAUL R TREGURTHA",
+            "direction": "Downbound",
+            "location": "Downbound Keweenaw",
+            "watchPoint": "Soo Locks",
+            "destination": "BURNS HARBOR",
+            "eta": "12-27-2026 19:05",
+            "cargo": "",
+            "timestamp": "12-27-2026 07:17",
+            "port": "Soo Locks"
+          },
+          {
+            "name": "ALGOMA SAULT",
+            "direction": "Downbound",
+            "location": "Point Iroquois",
+            "watchPoint": "Soo Locks",
+            "destination": "HAMILTON",
+            "eta": "12-27-2026 12:20",
+            "cargo": "",
+            "timestamp": "12-27-2026 11:21",
+            "port": "Soo Locks"
+          },
+          {
+            "name": "ALGOMA INTREPID",
+            "direction": "Downbound",
+            "location": "Soo Locks",
+            "watchPoint": "Soo Locks",
+            "destination": "TOLEDO",
+            "eta": "12-27-2026 11:36",
+            "cargo": "",
+            "timestamp": "12-27-2026 11:26",
+            "port": "Soo Locks"
+          },
+          {
+            "name": "ALGOMA INTREPID",
+            "direction": "Downbound",
+            "location": "Soo Locks",
+            "watchPoint": "Soo Locks",
+            "destination": "TOLEDO",
+            "eta": "12-27-2026 11:35",
+            "cargo": "",
+            "timestamp": "12-27-2026 11:25",
+            "port": "Soo Locks"
+          },
+          {
+            "name": "GARDNO",
+            "direction": "Downbound",
+            "location": "Soo Locks",
+            "watchPoint": "Soo Locks",
+            "destination": "M0NTREAL",
+            "eta": "12-27-2026 08:38",
+            "cargo": "",
+            "timestamp": "12-27-2026 08:28",
+            "port": "Soo Locks"
+          },
+          {
+            "name": "HON JAMES L OBERSTAR",
+            "direction": "Upbound",
+            "location": "Soo Locks",
+            "watchPoint": "Soo Locks",
+            "destination": "MARQUETTE",
+            "eta": "12-27-2026 07:07",
+            "cargo": "",
+            "timestamp": "12-27-2026 06:57",
+            "port": "Soo Locks"
+          },
+          {
+            "name": "WAISKA PILOT",
+            "direction": "Downbound",
+            "location": "Soo Locks",
+            "watchPoint": "Soo Locks",
+            "destination": "unknown",
+            "eta": "12-27-2026 06:14",
+            "cargo": "",
+            "timestamp": "12-27-2026 06:04",
+            "port": "Soo Locks"
+          },
+          {
+            "name": "WAISKA PILOT",
+            "direction": "Upbound",
+            "location": "Soo Locks",
+            "watchPoint": "Soo Locks",
+            "destination": "unknown",
+            "eta": "12-27-2026 04:44",
+            "cargo": "",
+            "timestamp": "12-27-2026 04:34",
+            "port": "Soo Locks"
+          },
+          {
+            "name": "WILFRED SYKES",
+            "direction": "Upbound",
+            "location": "Soo Locks",
+            "watchPoint": "Soo Locks",
+            "destination": "MARQUETTE, MI",
+            "eta": "12-27-2026 04:17",
+            "cargo": "",
+            "timestamp": "12-27-2026 04:07",
+            "port": "Soo Locks"
+          },
+          {
+            "name": "AMERICAN INTEGRITY",
+            "direction": "Upbound",
+            "location": "Soo Locks",
+            "watchPoint": "Soo Locks",
+            "destination": "TWO HARBORS",
+            "eta": "12-27-2026 03:24",
+            "cargo": "",
+            "timestamp": "12-27-2026 03:14",
+            "port": "Soo Locks"
+          },
+          {
+            "name": "KATHY MCKEIL",
+            "direction": "Upbound",
+            "location": "Soo Locks",
+            "watchPoint": "Soo Locks",
+            "destination": "CATHU",
+            "eta": "12-26-2026 23:21",
+            "cargo": "",
+            "timestamp": "12-26-2026 23:11",
+            "port": "Soo Locks"
+          },
+          {
+            "name": "W I SCOTT PURVIS",
+            "direction": "Downbound",
+            "location": "Soo Locks",
+            "watchPoint": "Soo Locks",
+            "destination": "CA SSM",
+            "eta": "12-26-2026 19:51",
+            "cargo": "",
+            "timestamp": "12-26-2026 19:41",
+            "port": "Soo Locks"
+          },
+          {
+            "name": "MIEDWIE",
+            "direction": "Upbound",
+            "location": "Soo Locks",
+            "watchPoint": "Soo Locks",
+            "destination": "CA SSM",
+            "eta": "12-26-2026 17:09",
+            "cargo": "",
+            "timestamp": "12-26-2026 16:59",
+            "port": "Soo Locks"
+          },
+          {
+            "name": "WAISKA PILOT",
+            "direction": "Upbound",
+            "location": "Soo Locks",
+            "watchPoint": "Soo Locks",
+            "destination": "unknown",
+            "eta": "12-26-2026 16:44",
+            "cargo": "",
+            "timestamp": "12-26-2026 16:34",
+            "port": "Soo Locks"
+          },
+          {
+            "name": "NORTHERN VENTURE",
+            "direction": "Upbound",
+            "location": "Soo Locks",
+            "watchPoint": "Soo Locks",
+            "destination": "THUNDER BAY",
+            "eta": "12-26-2026 14:20",
+            "cargo": "",
+            "timestamp": "12-26-2026 14:10",
+            "port": "Soo Locks"
+          },
+          {
+            "name": "BURNS HARBOR",
+            "direction": "Upbound",
+            "location": "Soo Locks",
+            "watchPoint": "Soo Locks",
+            "destination": "SILVER BAY",
+            "eta": "12-26-2026 11:57",
+            "cargo": "",
+            "timestamp": "12-26-2026 11:47",
+            "port": "Soo Locks"
+          },
+          {
+            "name": "ALGOMA MARINER",
+            "direction": "Downbound",
+            "location": "Soo Locks",
+            "watchPoint": "Soo Locks",
+            "destination": "BAIE COMEAU",
+            "eta": "12-26-2026 09:20",
+            "cargo": "",
+            "timestamp": "12-26-2026 09:10",
+            "port": "Soo Locks"
+          },
+          {
+            "name": "FEDERAL MINNESOTA",
+            "direction": "Downbound",
+            "location": "Soo Locks",
+            "watchPoint": "Soo Locks",
+            "destination": "unknown",
+            "eta": "12-26-2026 08:02",
+            "cargo": "",
+            "timestamp": "12-26-2026 07:52",
+            "port": "Soo Locks"
+          },
+          {
+            "name": "AMERICAN MARINER",
+            "direction": "Downbound",
+            "location": "Soo Locks",
+            "watchPoint": "Soo Locks",
+            "destination": "INDIANA HARBOR",
+            "eta": "12-26-2026 06:22",
+            "cargo": "",
+            "timestamp": "12-26-2026 06:12",
+            "port": "Soo Locks"
+          },
+          {
+            "name": "JOHN J. BOLAND",
+            "direction": "Downbound",
+            "location": "Soo Locks",
+            "watchPoint": "Soo Locks",
+            "destination": "INDIANA HARBOR",
+            "eta": "12-26-2026 04:59",
+            "cargo": "",
+            "timestamp": "12-26-2026 04:49",
+            "port": "Soo Locks"
+          }
+        ],
+        "total": 20,
+        "status": "ok",
+        "fetched_at": "2026-12-27T16:40:51.472Z"
+      },
+      {
+        "port": "Port Huron / St. Clair River",
+        "portId": "3",
+        "vessels": [
+          {
+            "name": "CLYDE S VANENKEVORT",
+            "direction": "Upbound",
+            "location": "Grassy Island",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "SILVER BAY",
+            "eta": "12-27-2026 14:31",
+            "cargo": "",
+            "timestamp": "12-27-2026 08:31",
+            "port": "Port Huron / St. Clair River"
+          },
+          {
+            "name": "ALGOMA ENDEAVOUR",
+            "direction": "Upbound",
+            "location": "Algonac",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "THUNDER BAY",
+            "eta": "12-27-2026 12:42",
+            "cargo": "",
+            "timestamp": "12-27-2026 10:41",
+            "port": "Port Huron / St. Clair River"
+          },
+          {
+            "name": "ALGOMA ENDEAVOUR",
+            "direction": "Upbound",
+            "location": "St. Clair",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "THUNDER BAY",
+            "eta": "12-27-2026 12:36",
+            "cargo": "",
+            "timestamp": "12-27-2026 11:40",
+            "port": "Port Huron / St. Clair River"
+          },
+          {
+            "name": "UNDAUNTED",
+            "direction": "Downbound",
+            "location": "Downbound 11 and 12",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "MONROE",
+            "eta": "12-27-2026 11:13",
+            "cargo": "",
+            "timestamp": "12-27-2026 10:07",
+            "port": "Port Huron / St. Clair River"
+          },
+          {
+            "name": "UNDAUNTED",
+            "direction": "Downbound",
+            "location": "Vantage Point / Port Huron",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "MONROE",
+            "eta": "12-27-2026 11:05",
+            "cargo": "",
+            "timestamp": "12-27-2026 11:05",
+            "port": "Port Huron / St. Clair River"
+          },
+          {
+            "name": "ALGOMA MARINER",
+            "direction": "Downbound",
+            "location": "Vantage Point / Port Huron",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "BAIE COMEAU",
+            "eta": "12-27-2026 07:53",
+            "cargo": "",
+            "timestamp": "12-27-2026 07:53",
+            "port": "Port Huron / St. Clair River"
+          },
+          {
+            "name": "FEDERAL MINNESOTA",
+            "direction": "Downbound",
+            "location": "Vantage Point / Port Huron",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "CAMTR",
+            "eta": "12-27-2026 05:32",
+            "cargo": "",
+            "timestamp": "12-27-2026 05:32",
+            "port": "Port Huron / St. Clair River"
+          },
+          {
+            "name": "ALBERT",
+            "direction": "Upbound",
+            "location": "Vantage Point / Port Huron",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "CHEBOYGAN",
+            "eta": "12-26-2026 22:35",
+            "cargo": "",
+            "timestamp": "12-26-2026 22:35",
+            "port": "Port Huron / St. Clair River"
+          },
+          {
+            "name": "HERBERT C JACKSON",
+            "direction": "Downbound",
+            "location": "Vantage Point / Port Huron",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "USMQT>USCLE",
+            "eta": "12-26-2026 21:34",
+            "cargo": "",
+            "timestamp": "12-26-2026 21:34",
+            "port": "Port Huron / St. Clair River"
+          },
+          {
+            "name": "CAPT. HENRY JACKMAN",
+            "direction": "Downbound",
+            "location": "Vantage Point / Port Huron",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "BAIE COMEAU",
+            "eta": "12-26-2026 18:37",
+            "cargo": "",
+            "timestamp": "12-26-2026 18:37",
+            "port": "Port Huron / St. Clair River"
+          },
+          {
+            "name": "FINNBORG",
+            "direction": "Downbound",
+            "location": "Vantage Point / Port Huron",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "CAMTR",
+            "eta": "12-26-2026 08:59",
+            "cargo": "",
+            "timestamp": "12-26-2026 08:59",
+            "port": "Port Huron / St. Clair River"
+          },
+          {
+            "name": "POLSTEAM GOPLO",
+            "direction": "Downbound",
+            "location": "Vantage Point / Port Huron",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "CA THU> CA QUE",
+            "eta": "12-26-2026 08:51",
+            "cargo": "",
+            "timestamp": "12-26-2026 08:51",
+            "port": "Port Huron / St. Clair River"
+          },
+          {
+            "name": "RESKO",
+            "direction": "Downbound",
+            "location": "Vantage Point / Port Huron",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "CA MTR",
+            "eta": "12-26-2026 07:38",
+            "cargo": "",
+            "timestamp": "12-26-2026 07:38",
+            "port": "Port Huron / St. Clair River"
+          },
+          {
+            "name": "HARBOUR PIONEER",
+            "direction": "Downbound",
+            "location": "Vantage Point / Port Huron",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "CASNI>CAMTR",
+            "eta": "12-26-2026 07:20",
+            "cargo": "",
+            "timestamp": "12-26-2026 07:20",
+            "port": "Port Huron / St. Clair River"
+          },
+          {
+            "name": "SARAH DESGAGNES",
+            "direction": "Downbound",
+            "location": "Vantage Point / Port Huron",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "SARNIA",
+            "eta": "12-26-2026 06:48",
+            "cargo": "",
+            "timestamp": "12-26-2026 06:48",
+            "port": "Port Huron / St. Clair River"
+          },
+          {
+            "name": "JOYCE L VANENKEVORT",
+            "direction": "Upbound",
+            "location": "Vantage Point / Port Huron",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "SUPERIOR",
+            "eta": "12-24-2026 15:04",
+            "cargo": "",
+            "timestamp": "12-24-2026 15:04",
+            "port": "Port Huron / St. Clair River"
+          },
+          {
+            "name": "PRIME",
+            "direction": "Upbound",
+            "location": "Vantage Point / Port Huron",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "CA SNI",
+            "eta": "12-24-2026 07:31",
+            "cargo": "",
+            "timestamp": "12-24-2026 07:31",
+            "port": "Port Huron / St. Clair River"
+          },
+          {
+            "name": "KATHY MCKEIL",
+            "direction": "Upbound",
+            "location": "Vantage Point / Port Huron",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "CATHU",
+            "eta": "12-24-2026 05:10",
+            "cargo": "",
+            "timestamp": "12-24-2026 05:10",
+            "port": "Port Huron / St. Clair River"
+          },
+          {
+            "name": "CSL ASSINIBOINE",
+            "direction": "Upbound",
+            "location": "Vantage Point / Port Huron",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "CHICAGO, IL",
+            "eta": "12-24-2026 05:01",
+            "cargo": "",
+            "timestamp": "12-24-2026 05:01",
+            "port": "Port Huron / St. Clair River"
+          },
+          {
+            "name": "ROBERT S. PIERSON",
+            "direction": "Upbound",
+            "location": "Vantage Point / Port Huron",
+            "watchPoint": "Vantage Point / Port Huron",
+            "destination": "KINGSVILLE",
+            "eta": "12-24-2026 04:33",
+            "cargo": "",
+            "timestamp": "12-24-2026 04:33",
+            "port": "Port Huron / St. Clair River"
+          }
+        ],
+        "total": 20,
+        "status": "ok",
+        "fetched_at": "2026-12-27T16:40:51.472Z"
+      },
+      {
+        "port": "Detroit River",
+        "portId": "8",
+        "vessels": [
+          {
+            "name": "SAMUEL RISLEY",
+            "direction": "Upbound",
+            "location": "South East Shoal",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "ATON",
+            "eta": "12-27-2026 18:35",
+            "cargo": "",
+            "timestamp": "12-27-2026 10:13",
+            "port": "Detroit River"
+          },
+          {
+            "name": "LEO A. MCARTHUR",
+            "direction": "Upbound",
+            "location": "South East Shoal",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "DETROIT",
+            "eta": "12-27-2026 16:50",
+            "cargo": "",
+            "timestamp": "12-27-2026 09:50",
+            "port": "Detroit River"
+          },
+          {
+            "name": "UNDAUNTED",
+            "direction": "Downbound",
+            "location": "Downbound 11 and 12",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "MONROE",
+            "eta": "12-27-2026 16:41",
+            "cargo": "",
+            "timestamp": "12-27-2026 10:07",
+            "port": "Detroit River"
+          },
+          {
+            "name": "UNDAUNTED",
+            "direction": "Downbound",
+            "location": "Vantage Point / Port Huron",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "MONROE",
+            "eta": "12-27-2026 16:16",
+            "cargo": "",
+            "timestamp": "12-27-2026 11:05",
+            "port": "Detroit River"
+          },
+          {
+            "name": "CSL WELLAND",
+            "direction": "Upbound",
+            "location": "South East Shoal",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "CHICAGO",
+            "eta": "12-27-2026 14:24",
+            "cargo": "",
+            "timestamp": "12-27-2026 09:39",
+            "port": "Detroit River"
+          },
+          {
+            "name": "ONTARIO VENTURE",
+            "direction": "Upbound",
+            "location": "South East Shoal",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "TOLEDO",
+            "eta": "12-27-2026 13:10",
+            "cargo": "",
+            "timestamp": "12-27-2026 08:04",
+            "port": "Detroit River"
+          },
+          {
+            "name": "ALGOMA MARINER",
+            "direction": "Downbound",
+            "location": "Crib Light",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "",
+            "eta": "12-27-2026 12:51",
+            "cargo": "",
+            "timestamp": "12-27-2026 11:40",
+            "port": "Detroit River"
+          },
+          {
+            "name": "FEDERAL MINNESOTA",
+            "direction": "Downbound",
+            "location": "Dossin Museum / Detroit",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "CAMTR",
+            "eta": "12-27-2026 10:24",
+            "cargo": "",
+            "timestamp": "12-27-2026 10:24",
+            "port": "Detroit River"
+          },
+          {
+            "name": "FEDERAL MINNESOTA",
+            "direction": "Downbound",
+            "location": "Dossin Museum / Detroit",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "CAMTR",
+            "eta": "12-27-2026 10:16",
+            "cargo": "",
+            "timestamp": "12-27-2026 10:16",
+            "port": "Detroit River"
+          },
+          {
+            "name": "CLYDE S VANENKEVORT",
+            "direction": "Upbound",
+            "location": "Grassy Island",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "SILVER BAY",
+            "eta": "12-27-2026 09:35",
+            "cargo": "",
+            "timestamp": "12-27-2026 08:31",
+            "port": "Detroit River"
+          },
+          {
+            "name": "ALGOMA ENDEAVOUR",
+            "direction": "Upbound",
+            "location": "Dossin Museum / Detroit",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "THUNDER BAY",
+            "eta": "12-27-2026 08:02",
+            "cargo": "",
+            "timestamp": "12-27-2026 08:02",
+            "port": "Detroit River"
+          },
+          {
+            "name": "JOSEPH L BLOCK",
+            "direction": "Downbound",
+            "location": "Dossin Museum / Detroit",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "XX XXX>US^05P8",
+            "eta": "12-27-2026 03:15",
+            "cargo": "",
+            "timestamp": "12-27-2026 03:15",
+            "port": "Detroit River"
+          },
+          {
+            "name": "HERBERT C JACKSON",
+            "direction": "Downbound",
+            "location": "Dossin Museum / Detroit",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "USMQT>USCLE",
+            "eta": "12-27-2026 02:33",
+            "cargo": "",
+            "timestamp": "12-27-2026 02:33",
+            "port": "Detroit River"
+          },
+          {
+            "name": "CAPT. HENRY JACKMAN",
+            "direction": "Downbound",
+            "location": "Dossin Museum / Detroit",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "BAIE COMEAU",
+            "eta": "12-26-2026 23:34",
+            "cargo": "",
+            "timestamp": "12-26-2026 23:34",
+            "port": "Detroit River"
+          },
+          {
+            "name": "CAPT. HENRY JACKMAN",
+            "direction": "Downbound",
+            "location": "Dossin Museum / Detroit",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "BAIE COMEAU",
+            "eta": "12-26-2026 23:27",
+            "cargo": "",
+            "timestamp": "12-26-2026 23:27",
+            "port": "Detroit River"
+          },
+          {
+            "name": "ALGOMA DISCOVERY",
+            "direction": "Downbound",
+            "location": "Dossin Museum / Detroit",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "SOREL",
+            "eta": "12-26-2026 19:25",
+            "cargo": "",
+            "timestamp": "12-26-2026 19:25",
+            "port": "Detroit River"
+          },
+          {
+            "name": "RADCLIFFE R LATIMER",
+            "direction": "Downbound",
+            "location": "Dossin Museum / Detroit",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "QUEBEC CITY",
+            "eta": "12-26-2026 18:35",
+            "cargo": "",
+            "timestamp": "12-26-2026 18:35",
+            "port": "Detroit River"
+          },
+          {
+            "name": "LEE A. TREGURTHA",
+            "direction": "Downbound",
+            "location": "Dossin Museum / Detroit",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "TOLEDO",
+            "eta": "12-26-2026 16:21",
+            "cargo": "",
+            "timestamp": "12-26-2026 16:21",
+            "port": "Detroit River"
+          },
+          {
+            "name": "ALBERT",
+            "direction": "Upbound",
+            "location": "Dossin Museum / Detroit",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "CHEBOYGAN",
+            "eta": "12-26-2026 14:55",
+            "cargo": "",
+            "timestamp": "12-26-2026 14:55",
+            "port": "Detroit River"
+          },
+          {
+            "name": "FINNBORG",
+            "direction": "Downbound",
+            "location": "Dossin Museum / Detroit",
+            "watchPoint": "Dossin Museum / Detroit",
+            "destination": "CAMTR",
+            "eta": "12-26-2026 13:49",
+            "cargo": "",
+            "timestamp": "12-26-2026 13:49",
+            "port": "Detroit River"
+          }
+        ],
+        "total": 20,
+        "status": "ok",
+        "fetched_at": "2026-12-27T16:40:51.499Z"
+      },
+      {
+        "port": "Welland Canal",
+        "portId": "44",
+        "vessels": [
+          {
+            "name": "ALGOMA BUFFALO",
+            "direction": "Inbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "MELDRUM BAY",
+            "eta": "12-27-2026 11:20",
+            "cargo": "",
+            "timestamp": "12-27-2026 11:20",
+            "port": "Welland Canal"
+          },
+          {
+            "name": "WHITEFISH BAY",
+            "direction": "Inbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "PORT WELLER",
+            "eta": "12-27-2026 10:34",
+            "cargo": "",
+            "timestamp": "12-27-2026 10:34",
+            "port": "Welland Canal"
+          },
+          {
+            "name": "CSL TADOUSSAC",
+            "direction": "Outbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "BOWMANVILLE",
+            "eta": "12-27-2026 10:20",
+            "cargo": "",
+            "timestamp": "12-27-2026 10:20",
+            "port": "Welland Canal"
+          },
+          {
+            "name": "ALGOMA INNOVATOR",
+            "direction": "Inbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "THUNDER BAY",
+            "eta": "12-27-2026 07:08",
+            "cargo": "",
+            "timestamp": "12-27-2026 07:08",
+            "port": "Welland Canal"
+          },
+          {
+            "name": "ALGOSOLIS",
+            "direction": "Inbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "CA NAN",
+            "eta": "12-27-2026 00:31",
+            "cargo": "",
+            "timestamp": "12-27-2026 00:31",
+            "port": "Welland Canal"
+          },
+          {
+            "name": "FLORENCE SPIRIT",
+            "direction": "Inbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "DETROIT-ZUG",
+            "eta": "12-26-2026 16:05",
+            "cargo": "",
+            "timestamp": "12-26-2026 16:05",
+            "port": "Welland Canal"
+          },
+          {
+            "name": "CSL NIAGARA",
+            "direction": "Inbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "SUPERIOR",
+            "eta": "12-26-2026 13:29",
+            "cargo": "",
+            "timestamp": "12-26-2026 13:29",
+            "port": "Welland Canal"
+          },
+          {
+            "name": "257037140 NO",
+            "direction": "Outbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "unknown",
+            "eta": "12-25-2026 08:09",
+            "cargo": "",
+            "timestamp": "12-25-2026 08:09",
+            "port": "Welland Canal"
+          },
+          {
+            "name": "MVCHIPPEWA,III",
+            "direction": "Inbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "PORT WELLER",
+            "eta": "12-23-2026 08:58",
+            "cargo": "",
+            "timestamp": "12-23-2026 08:58",
+            "port": "Welland Canal"
+          },
+          {
+            "name": "LEO A. MCARTHUR",
+            "direction": "Inbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "DETROIT",
+            "eta": "12-23-2026 05:52",
+            "cargo": "",
+            "timestamp": "12-23-2026 05:52",
+            "port": "Welland Canal"
+          },
+          {
+            "name": "CSL LAURENTIEN",
+            "direction": "Inbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "SANDUSKY",
+            "eta": "12-22-2026 18:35",
+            "cargo": "",
+            "timestamp": "12-22-2026 18:35",
+            "port": "Welland Canal"
+          },
+          {
+            "name": "PW PILOT BOAT",
+            "direction": "Outbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "unknown",
+            "eta": "12-22-2026 17:53",
+            "cargo": "",
+            "timestamp": "12-22-2026 17:53",
+            "port": "Welland Canal"
+          },
+          {
+            "name": "316051091 CA",
+            "direction": "Inbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "CANAN",
+            "eta": "12-21-2026 10:59",
+            "cargo": "",
+            "timestamp": "12-21-2026 10:59",
+            "port": "Welland Canal"
+          },
+          {
+            "name": "ALGOCANADA",
+            "direction": "Inbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "NANTICOKE",
+            "eta": "12-19-2026 03:47",
+            "cargo": "",
+            "timestamp": "12-19-2026 03:47",
+            "port": "Welland Canal"
+          },
+          {
+            "name": "316012895 CA",
+            "direction": "Inbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "unknown",
+            "eta": "12-19-2026 03:40",
+            "cargo": "",
+            "timestamp": "12-19-2026 03:40",
+            "port": "Welland Canal"
+          },
+          {
+            "name": "VENTURE II",
+            "direction": "Inbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "COBURG",
+            "eta": "9-20-2026 17:00",
+            "cargo": "",
+            "timestamp": "9-20-2026 17:00",
+            "port": "Welland Canal"
+          },
+          {
+            "name": "316095536 CA",
+            "direction": "Inbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "unknown",
+            "eta": "9-13-2026 16:11",
+            "cargo": "",
+            "timestamp": "9-13-2026 16:11",
+            "port": "Welland Canal"
+          },
+          {
+            "name": "CREEATION",
+            "direction": "Outbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "",
+            "eta": "9-3-2026 15:51",
+            "cargo": "",
+            "timestamp": "9-3-2026 15:51",
+            "port": "Welland Canal"
+          },
+          {
+            "name": "ARIES",
+            "direction": "Outbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "",
+            "eta": "9-1-2026 17:43",
+            "cargo": "",
+            "timestamp": "9-1-2026 17:43",
+            "port": "Welland Canal"
+          },
+          {
+            "name": "SALTED RIM 1",
+            "direction": "Inbound",
+            "location": "Port Weller",
+            "watchPoint": "Welland Canal",
+            "destination": "",
+            "eta": "8-21-2026 13:07",
+            "cargo": "",
+            "timestamp": "8-21-2026 13:07",
+            "port": "Welland Canal"
+          }
+        ],
+        "total": 20,
+        "status": "ok",
+        "fetched_at": "2026-12-27T16:40:51.444Z"
+      },
+      {
+        "port": "Straits of Mackinac",
+        "portId": "23",
+        "vessels": [
+          {
+            "name": "KAREN ANDRIE",
+            "direction": "Eastbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "TOLEDO",
+            "eta": "12-27-2026 10:23",
+            "cargo": "",
+            "timestamp": "12-27-2026 10:23",
+            "port": "Straits of Mackinac"
+          },
+          {
+            "name": "H LEE WHITE",
+            "direction": "Eastbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "MARQUETTE",
+            "eta": "12-27-2026 09:57",
+            "cargo": "",
+            "timestamp": "12-27-2026 09:57",
+            "port": "Straits of Mackinac"
+          },
+          {
+            "name": "GL OSTRANDER",
+            "direction": "Westbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "MUSKEGON",
+            "eta": "12-27-2026 08:23",
+            "cargo": "",
+            "timestamp": "12-27-2026 08:23",
+            "port": "Straits of Mackinac"
+          },
+          {
+            "name": "CSL ASSINIBOINE",
+            "direction": "Westbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "CHICAGO, IL",
+            "eta": "12-27-2026 01:44",
+            "cargo": "",
+            "timestamp": "12-27-2026 01:44",
+            "port": "Straits of Mackinac"
+          },
+          {
+            "name": "MARK W. BARKER",
+            "direction": "Westbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "GREEN BAY",
+            "eta": "12-26-2026 23:43",
+            "cargo": "",
+            "timestamp": "12-26-2026 23:43",
+            "port": "Straits of Mackinac"
+          },
+          {
+            "name": "HON JAMES L OBERSTAR",
+            "direction": "Eastbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "MARQUETTE",
+            "eta": "12-26-2026 23:08",
+            "cargo": "",
+            "timestamp": "12-26-2026 23:08",
+            "port": "Straits of Mackinac"
+          },
+          {
+            "name": "WILFRED SYKES",
+            "direction": "Eastbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "MARQUETTE, MI",
+            "eta": "12-26-2026 20:39",
+            "cargo": "",
+            "timestamp": "12-26-2026 20:39",
+            "port": "Straits of Mackinac"
+          },
+          {
+            "name": "AMERICAN INTEGRITY",
+            "direction": "Eastbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "TWO HARBORS",
+            "eta": "12-26-2026 18:59",
+            "cargo": "",
+            "timestamp": "12-26-2026 18:59",
+            "port": "Straits of Mackinac"
+          },
+          {
+            "name": "PRIME",
+            "direction": "Westbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "US GRB",
+            "eta": "12-26-2026 17:07",
+            "cargo": "",
+            "timestamp": "12-26-2026 17:07",
+            "port": "Straits of Mackinac"
+          },
+          {
+            "name": "AMERICAN MARINER",
+            "direction": "Westbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "INDIANA HARBOR",
+            "eta": "12-26-2026 16:33",
+            "cargo": "",
+            "timestamp": "12-26-2026 16:33",
+            "port": "Straits of Mackinac"
+          },
+          {
+            "name": "JOHN J. BOLAND",
+            "direction": "Westbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "INDIANA HARBOR",
+            "eta": "12-26-2026 15:24",
+            "cargo": "",
+            "timestamp": "12-26-2026 15:24",
+            "port": "Straits of Mackinac"
+          },
+          {
+            "name": "EDWIN H. GOTT",
+            "direction": "Westbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "GARY",
+            "eta": "12-26-2026 14:16",
+            "cargo": "",
+            "timestamp": "12-26-2026 14:16",
+            "port": "Straits of Mackinac"
+          },
+          {
+            "name": "GREAT REPUBLIC",
+            "direction": "Westbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "unknown",
+            "eta": "12-26-2026 10:52",
+            "cargo": "",
+            "timestamp": "12-26-2026 10:52",
+            "port": "Straits of Mackinac"
+          },
+          {
+            "name": "CALUMET",
+            "direction": "Westbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "INDIANA HARBOR 7H",
+            "eta": "12-26-2026 10:48",
+            "cargo": "",
+            "timestamp": "12-26-2026 10:48",
+            "port": "Straits of Mackinac"
+          },
+          {
+            "name": "ALPENA",
+            "direction": "Westbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "MILWAUKEE",
+            "eta": "12-26-2026 09:30",
+            "cargo": "",
+            "timestamp": "12-26-2026 09:30",
+            "port": "Straits of Mackinac"
+          },
+          {
+            "name": "JOHN G MUNSON",
+            "direction": "Westbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "GARY",
+            "eta": "12-26-2026 07:58",
+            "cargo": "",
+            "timestamp": "12-26-2026 07:58",
+            "port": "Straits of Mackinac"
+          },
+          {
+            "name": "KAYE E BARKER",
+            "direction": "Westbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "INDIANA HARBOR",
+            "eta": "12-26-2026 03:45",
+            "cargo": "",
+            "timestamp": "12-26-2026 03:45",
+            "port": "Straits of Mackinac"
+          },
+          {
+            "name": "BURNS HARBOR",
+            "direction": "Eastbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "SILVER BAY",
+            "eta": "12-24-2026 02:58",
+            "cargo": "",
+            "timestamp": "12-24-2026 02:58",
+            "port": "Straits of Mackinac"
+          },
+          {
+            "name": "MANITOWOC",
+            "direction": "Eastbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "MARQUETTE",
+            "eta": "12-23-2026 23:25",
+            "cargo": "",
+            "timestamp": "12-23-2026 23:25",
+            "port": "Straits of Mackinac"
+          },
+          {
+            "name": "PRESQUE ISLE",
+            "direction": "Eastbound",
+            "location": "Straits of Mackinac",
+            "watchPoint": "Straits of Mackinac",
+            "destination": "TWO HARBORS",
+            "eta": "12-23-2026 22:42",
+            "cargo": "",
+            "timestamp": "12-23-2026 22:42",
+            "port": "Straits of Mackinac"
+          }
+        ],
+        "total": 20,
+        "status": "ok",
+        "fetched_at": "2026-12-27T16:40:51.544Z"
+      },
+      {
+        "port": "Duluth / Superior",
+        "portId": "17",
+        "vessels": [
+          {
+            "name": "MASSACHUSETTS",
+            "direction": "Inbound",
+            "location": "Superior Entry",
+            "watchPoint": "Duluth / Superior",
+            "destination": "CLEVELAND",
+            "eta": "12-26-2026 15:50",
+            "cargo": "",
+            "timestamp": "12-26-2026 15:50",
+            "port": "Duluth / Superior"
+          },
+          {
+            "name": "MESABI MINER",
+            "direction": "Outbound",
+            "location": "Duluth Piers",
+            "watchPoint": "Duluth / Superior",
+            "destination": "GARY",
+            "eta": "12-26-2026 14:36",
+            "cargo": "",
+            "timestamp": "12-26-2026 14:36",
+            "port": "Duluth / Superior"
+          },
+          {
+            "name": "368856000 US",
+            "direction": "Inbound",
+            "location": "Superior Entry",
+            "watchPoint": "Duluth / Superior",
+            "destination": "DULUTH ICEBREAKING",
+            "eta": "12-20-2026 19:19",
+            "cargo": "",
+            "timestamp": "12-20-2026 19:19",
+            "port": "Duluth / Superior"
+          },
+          {
+            "name": "WREN 1",
+            "direction": "Inbound",
+            "location": "Duluth Piers",
+            "watchPoint": "Duluth / Superior",
+            "destination": "unknown",
+            "eta": "12-15-2026 01:00",
+            "cargo": "",
+            "timestamp": "12-15-2026 01:00",
+            "port": "Duluth / Superior"
+          },
+          {
+            "name": "KENTUCKY",
+            "direction": "Inbound",
+            "location": "Duluth Piers",
+            "watchPoint": "Duluth / Superior",
+            "destination": "DULUTH SUPERIOR",
+            "eta": "11-22-2026 17:43",
+            "cargo": "",
+            "timestamp": "11-22-2026 17:43",
+            "port": "Duluth / Superior"
+          },
+          {
+            "name": "TWEETY",
+            "direction": "Inbound",
+            "location": "Superior Entry",
+            "watchPoint": "Duluth / Superior",
+            "destination": "unknown",
+            "eta": "11-21-2026 22:31",
+            "cargo": "",
+            "timestamp": "11-21-2026 22:31",
+            "port": "Duluth / Superior"
+          },
+          {
+            "name": "SAMUEL DE CHAMPLAIN",
+            "direction": "Inbound",
+            "location": "Duluth Piers",
+            "watchPoint": "Duluth / Superior",
+            "destination": "SUPERIOR",
+            "eta": "11-18-2026 06:50",
+            "cargo": "",
+            "timestamp": "11-18-2026 06:50",
+            "port": "Duluth / Superior"
+          },
+          {
+            "name": "BLUE HERON",
+            "direction": "Inbound",
+            "location": "Superior Entry",
+            "watchPoint": "Duluth / Superior",
+            "destination": "SUPERIOR.WI",
+            "eta": "11-17-2026 12:57",
+            "cargo": "",
+            "timestamp": "11-17-2026 12:57",
+            "port": "Duluth / Superior"
+          },
+          {
+            "name": "BILLMAIER",
+            "direction": "Inbound",
+            "location": "Superior Entry",
+            "watchPoint": "Duluth / Superior",
+            "destination": "DULUTH MN",
+            "eta": "11-3-2026 17:32",
+            "cargo": "",
+            "timestamp": "11-3-2026 17:32",
+            "port": "Duluth / Superior"
+          },
+          {
+            "name": "HELIOS",
+            "direction": "Inbound",
+            "location": "Superior Entry",
+            "watchPoint": "Duluth / Superior",
+            "destination": "",
+            "eta": "10-29-2026 19:00",
+            "cargo": "",
+            "timestamp": "10-29-2026 19:00",
+            "port": "Duluth / Superior"
+          },
+          {
+            "name": "SD-2049 (UNCREWED)",
+            "direction": "Inbound",
+            "location": "Superior Entry",
+            "watchPoint": "Duluth / Superior",
+            "destination": "",
+            "eta": "10-25-2026 11:11",
+            "cargo": "",
+            "timestamp": "10-25-2026 11:11",
+            "port": "Duluth / Superior"
+          },
+          {
+            "name": "SD-2048 (UNCREWED)",
+            "direction": "Inbound",
+            "location": "Superior Entry",
+            "watchPoint": "Duluth / Superior",
+            "destination": "",
+            "eta": "10-25-2026 09:29",
+            "cargo": "",
+            "timestamp": "10-25-2026 09:29",
+            "port": "Duluth / Superior"
+          },
+          {
+            "name": "RED HERRING",
+            "direction": "Inbound",
+            "location": "Superior Entry",
+            "watchPoint": "Duluth / Superior",
+            "destination": "",
+            "eta": "10-24-2026 21:00",
+            "cargo": "",
+            "timestamp": "10-24-2026 21:00",
+            "port": "Duluth / Superior"
+          },
+          {
+            "name": "HELEN H",
+            "direction": "Inbound",
+            "location": "Duluth Piers",
+            "watchPoint": "Duluth / Superior",
+            "destination": "DULUTH",
+            "eta": "10-22-2026 10:31",
+            "cargo": "",
+            "timestamp": "10-22-2026 10:31",
+            "port": "Duluth / Superior"
+          },
+          {
+            "name": "VISTA STAR",
+            "direction": "Outbound",
+            "location": "Duluth Piers",
+            "watchPoint": "Duluth / Superior",
+            "destination": "DULUTH",
+            "eta": "10-22-2026 02:13",
+            "cargo": "",
+            "timestamp": "10-22-2026 02:13",
+            "port": "Duluth / Superior"
+          },
+          {
+            "name": "R V LAKE EXPLORER II",
+            "direction": "Inbound",
+            "location": "Duluth Piers",
+            "watchPoint": "Duluth / Superior",
+            "destination": "SUPERIOR, WI",
+            "eta": "10-21-2026 16:29",
+            "cargo": "",
+            "timestamp": "10-21-2026 16:29",
+            "port": "Duluth / Superior"
+          },
+          {
+            "name": "TWO SHOES",
+            "direction": "Inbound",
+            "location": "Superior Entry",
+            "watchPoint": "Duluth / Superior",
+            "destination": "",
+            "eta": "10-19-2026 15:35",
+            "cargo": "",
+            "timestamp": "10-19-2026 15:35",
+            "port": "Duluth / Superior"
+          },
+          {
+            "name": "ISLAND FUN",
+            "direction": "Inbound",
+            "location": "Superior Entry",
+            "watchPoint": "Duluth / Superior",
+            "destination": "",
+            "eta": "10-14-2026 16:24",
+            "cargo": "",
+            "timestamp": "10-14-2026 16:24",
+            "port": "Duluth / Superior"
+          },
+          {
+            "name": "KALLISTE",
+            "direction": "Inbound",
+            "location": "Duluth Piers",
+            "watchPoint": "Duluth / Superior",
+            "destination": "",
+            "eta": "10-13-2026 18:04",
+            "cargo": "",
+            "timestamp": "10-13-2026 18:04",
+            "port": "Duluth / Superior"
+          },
+          {
+            "name": "UNDERDOG",
+            "direction": "Inbound",
+            "location": "Duluth Piers",
+            "watchPoint": "Duluth / Superior",
+            "destination": "",
+            "eta": "10-11-2026 14:00",
+            "cargo": "",
+            "timestamp": "10-11-2026 14:00",
+            "port": "Duluth / Superior"
+          }
+        ],
+        "total": 20,
+        "status": "ok",
+        "fetched_at": "2026-12-27T16:40:51.430Z"
+      },
+      {
+        "port": "Saginaw",
+        "portId": "51",
+        "vessels": [],
+        "total": 0,
+        "status": "ok",
+        "fetched_at": "2026-12-27T16:40:51.484Z"
+      }
+    ],
+    "todayInHistory": [
+      {
+        "title": "Arthur M. Anderson’s 5-year survey Attracts Shipyard Spectators",
+        "date": "2026-12-24T03:18:56",
+        "text": "Arthur M. Anderson at Ironhead Marine. [Toledo Balde - David Patch] TOLEDO, OH – The Toledo Shipyard isn’t a place that normally gets a lot of attention from Great Lakes shipping aficionados. But that changed early this month when the most famous ship still sailing the lakes — the SS Arthur M. Anderson — came in for inspection and maintenance after sitting idle for two years. “We’ve had a lot of interest in it. We’ve had people calling from Maine, New York, Pennsylvania,” said Tony LaMantia, owner of Ironhead Marine, which operates the shipyard owned by the Toledo-Lucas County Port Authority. “I’ve been here 16 years, and it’s certainly gotten the most attention, that’s for sure,” said K.C. Jacob, the shipyard superintendent. And not only does the Anderson’s presence at the local shipyard for what is known as its five-year survey bode well for its return to active service after its two-year layup, but its voyages during the 2027 shipping season will regularly include Toledo calls, Mr. LaMantia said. When built in 1952, the Anderson was one of eight nearly identical lake freighters designed primarily to haul iron ore for American steel mills either from the upper Great Lakes mining region or, for a while, through the St. Lawrence Seaway from eastern Quebec. But its story changed forever on the night of Nov. 10, 1975, when it transited eastern Lake Superior within hailing distance of the SS Edmund Fitzgerald. The Anderson’s pilothouse crew thus was the last to communicate with "
+      },
+      {
+        "title": "End of a 101-Year Era: Owen Sound's Historic Great Lakes Elevator Closes Its Doors",
+        "date": "2026-12-20T01:05:19",
+        "text": "OWEN SOUND, ON – Friday marked the end of an era on the Owen Sound waterfront as the historic Great Lakes Elevator Co. terminal officially closed its doors after 101 years of operation. Since its first delivery from the steamer Home Smith in 1925, this iconic Parrish & Heimbecker harbourfront landmark has welcomed generations of Great Lakes freighters bringing western grain from Thunder Bay to the Georgian Bay shore, including longtime regular visitors like the MV Saginaw, Cuyahoga, and Michipicoten, as well as the Ontario Venture, which made her inaugural visit to the terminal in May 2026. With the final truckload of grain now hauled away and the silos standing empty, it's bittersweet to say goodbye to a century of marine and agricultural history in Owen Sound Harbour. Above all, this landmark was defined by the local workers who ran it for more than a century – wishing the final shift and all past employees nothing but the best in their next chapter. Courtesy of Ship Junkies - Lakes, Locks & Rivers (LL&R) – Janey Anderson Crew at the now-closed Great Lakes Elevator Co. terminal."
+      }
+    ],
+    "waterLevels": [
+      {
+        "lake": "Lake Superior",
+        "city": "Marquette C.G.",
+        "stationName": "Marquette C.G.",
+        "stationId": "9099018",
+        "level_ft": 0.574,
+        "valueText": "0.574",
+        "observedAt": "2026-12-27T16:30:00Z",
+        "date": "2026-12-27 16:30",
+        "preliminary": true,
+        "status": "ok"
+      },
+      {
+        "lake": "Lake Michigan",
+        "city": "Holland",
+        "stationName": "Holland",
+        "stationId": "9087031",
+        "level_ft": 0.778,
+        "valueText": "0.778",
+        "observedAt": "2026-12-27T16:30:00Z",
+        "date": "2026-12-27 16:30",
+        "preliminary": true,
+        "status": "ok"
+      },
+      {
+        "lake": "Lake Huron",
+        "city": "Harbor Beach",
+        "stationName": "Harbor Beach",
+        "stationId": "9075014",
+        "level_ft": 0.863,
+        "valueText": "0.863",
+        "observedAt": "2026-12-27T16:30:00Z",
+        "date": "2026-12-27 16:30",
+        "preliminary": true,
+        "status": "ok"
+      },
+      {
+        "lake": "Saginaw Bay, Lake Huron",
+        "city": "Essexville",
+        "stationName": "Essexville",
+        "stationId": "9075035",
+        "level_ft": 1.03,
+        "valueText": "1.03",
+        "observedAt": "2026-12-27T16:30:00Z",
+        "date": "2026-12-27 16:30",
+        "preliminary": true,
+        "status": "ok"
+      },
+      {
+        "lake": "Lake Erie",
+        "city": "Fairport",
+        "stationName": "Fairport",
+        "stationId": "9063053",
+        "level_ft": 2.188,
+        "valueText": "2.188",
+        "observedAt": "2026-12-27T16:30:00Z",
+        "date": "2026-12-27 16:30",
+        "preliminary": true,
+        "status": "ok"
+      },
+      {
+        "lake": "Lake Ontario",
+        "city": "Oswego",
+        "stationName": "Oswego",
+        "stationId": "9052030",
+        "level_ft": 1.69,
+        "valueText": "1.69",
+        "observedAt": "2026-12-27T16:30:00Z",
+        "date": "2026-12-27 16:30",
+        "preliminary": true,
+        "status": "ok"
+      }
+    ],
+    "greatLakesNow": {
+      "items": [],
+      "status": "error",
+      "error": "HTTP 403",
+      "source": "Great Lakes Now"
+    },
+    "marineWeather": [
+      {
+        "lake": "Lake Superior",
+        "code": "LS",
+        "synopsis": "A 29.8 inch low over the Belcher Islands in Hudson Bay dissipates today through tonight. Meanwhile, high pressure builds northward from the Great Plains, eventually merging with a 30.6 inch high over Quebec by early Monday morning. Monday through Tuesday, as a weak 30.2 inch low dissipates west of the Great Lakes, a Nor'Easter as low as 29.3 inches will pass through New England. This displaces the high to Labrador, but keeps high pressure dominant over Lake Superior at 30.2 inches. As 30.3 inch high pressure spreads out over much of the eastern CONUS and northern Ontario Wednesday through Friday, another Nor'Easter of at least 29.5 inches will pass through the Canadian Maritimes.",
+        "wind": "",
+        "waveHeight": "2",
+        "warning": null,
+        "issuanceTime": "2026-12-27T15:01:00+00:00",
+        "status": "ok"
+      },
+      {
+        "lake": "Lake Michigan",
+        "code": "LM",
+        "synopsis": "No major changes to the going forecast this morning. High pressure around 30.2 inches will linger over the region into Monday. Generally light north winds are expected through tonight, becoming east on Monday. Weak low pressure around 30.0 inches should move east into northern Minnesota Monday, before weakening Monday night. East to northeast winds should linger Monday night, before shifting north to northwest Tuesday into Tuesday night. Another area of high pressure around 30.2 inches should move through the region Tuesday night. Winds should shift southwest Wednesday and linger into Thursday, as low pressure develops in the northern Rockies.",
+        "wind": "",
+        "waveHeight": "1",
+        "warning": null,
+        "issuanceTime": "2026-12-27T15:03:00+00:00",
+        "status": "ok"
+      },
+      {
+        "lake": "Lake Huron",
+        "code": "LH",
+        "synopsis": "A weak low pressure system, 30.10 inches, over the Tennessee Valley brings some light rain/snow to the southern waterways through this evening. Seasonably mild temperatures linger this week with a gradual uptick in north-northeasterly winds by Tuesday. Diffuse high pressure lingers over the Upper Midwest Monday and Tuesday while the aforementioned low strengthens, lifting across the Atlantic Coast as a Nor'easter.",
+        "wind": "",
+        "waveHeight": "2",
+        "warning": null,
+        "issuanceTime": "2026-12-27T14:56:00+00:00",
+        "status": "ok"
+      },
+      {
+        "lake": "Lake Erie",
+        "code": "LE",
+        "synopsis": "Low pressure 30.10 inches will move east across the Ohio Valley today with a lingering trough 30.10 inches lingering over the eastern Great Lakes through Tuesday. High pressure 30.20 inches will build east across the region Wednesday into Thursday.",
+        "wind": "",
+        "waveHeight": "1",
+        "warning": null,
+        "issuanceTime": "2026-12-27T14:38:00+00:00",
+        "status": "ok"
+      },
+      {
+        "lake": "Lake Ontario",
+        "code": "LO",
+        "synopsis": "A 30.4 inch area of high pressure near the Southeast coastline this evening will slide northward along the Atlantic coastline through tomorrow. A trough averaging 29.8 inches will then overspread the eastern Great Lakes from the Ohio Valley Sunday. A 29.2 inch low over the Delmarva Monday morning, will slowly strengthen to 29.0 inches as it moves northeast along the East Coast to eastern New England Monday night, then north into the Gulf of Saint Lawrence by late Tuesday. This surface low will begin to slowly fill to 29.2 inches by Thursday as it stalls near the Gulf of Saint Lawrence...this while a 30.4 inch surface high slowly builds across the Lake from the mid-Mississippi Valley Wednesday night and into Thursday.",
+        "wind": "",
+        "waveHeight": "1",
+        "warning": null,
+        "issuanceTime": "2026-12-27T15:03:00+00:00",
+        "status": "ok"
+      }
+    ],
+    "fetched_at": "2026-12-27T16:40:52.634Z"
+  },
+  "brief": {
+    "headline": "Capt. Henry Jackman opens a run of four downbound reports at the Dossin Museum in Detroit",
+    "deck": "Herbert C. Jackson and Joseph L. Block appeared between Capt. Henry Jackman and Federal Minnesota.",
+    "sections": [
+      {
+        "kicker": "",
+        "body": "Capt. Henry Jackman opened the sequence at 11:34 p.m. ET Dec. 26. Herbert C. Jackson appeared at the same point 179 minutes later, also downbound.\n\nThe next entry in the group was Joseph L. Block at 3:15 a.m. ET. The last was Federal Minnesota at 10:24 a.m. ET.\n\nCapt. Henry Jackman also appeared in the previous edition. At 10:00 a.m. ET Dec. 26, the same name was listed downbound at Harbor Beach."
+      },
+      {
+        "kicker": "At Port Weller, Whitefish Bay and Algoma Buffalo both inbound",
+        "body": "The two entries came 46 minutes apart.\n\nAt 10:34 a.m. ET, Whitefish Bay was listed inbound at Port Weller.\n\nThe entry for Algoma Buffalo came at 11:20 a.m. ET.\n\nEarlier, at 10:20 a.m. ET, CSL Tadoussac was listed outbound at Port Weller."
+      },
+      {
+        "kicker": "At the Watch Points",
+        "body": "Soo Locks: ALGOMA INTREPID, downbound, was reported at Soo Locks at 11:26 a.m. ET. Its AIS destination field reads TOLEDO. ALGOMA SAULT, downbound, was reported at Point Iroquois at 11:21 a.m. ET; BoatNerd estimates it at Soo Locks around 12:20 p.m. ET. Its AIS destination field reads HAMILTON. GARDNO, downbound, was reported at Soo Locks at 8:28 a.m. ET.\n\nPort Huron / St. Clair River: ALGOMA ENDEAVOUR, upbound, was reported at St. Clair at 11:40 a.m. ET; BoatNerd estimates it at Vantage Point / Port Huron around 12:36 p.m. ET. Its AIS destination field reads THUNDER BAY. CLYDE S VANENKEVORT, upbound, was reported at Grassy Island at 8:31 a.m. ET; BoatNerd estimates it at Vantage Point / Port Huron around 2:31 p.m. ET. Its AIS destination field reads SILVER BAY. ALBERT, upbound, was reported at Vantage Point / Port Huron at 10:35 p.m. ET Dec. 26. Its AIS destination field reads CHEBOYGAN.\n\nDetroit River: ALGOMA MARINER, downbound, was reported at Crib Light at 11:40 a.m. ET; BoatNerd estimates it at Dossin Museum / Detroit around 12:51 p.m. ET. UNDAUNTED, downbound, was reported at Vantage Point / Port Huron at 11:05 a.m. ET; BoatNerd estimates it at Dossin Museum / Detroit around 4:16 p.m. ET. Its AIS destination field reads MONROE. FEDERAL MINNESOTA, downbound, was reported at Dossin Museum / Detroit at 10:24 a.m. ET. Its AIS destination field reads CAMTR.\n\nWelland Canal: ALGOMA BUFFALO, inbound, was reported at Port Weller at 11:20 a.m. ET. Its AIS destination field reads MELDRUM BAY. WHITEFISH BAY, inbound, was reported at Port Weller at 10:34 a.m. ET. CSL TADOUSSAC, outbound, was reported at Port Weller at 10:20 a.m. ET. Its AIS destination field reads BOWMANVILLE.\n\nStraits of Mackinac: KAREN ANDRIE, eastbound, was reported at Straits of Mackinac at 10:23 a.m. ET. Its AIS destination field reads TOLEDO. H LEE WHITE, eastbound, was reported at Straits of Mackinac at 9:57 a.m. ET. Its AIS destination field reads MARQUETTE. GL OSTRANDER, westbound, was reported at Straits of Mackinac at 8:23 a.m. ET. Its AIS destination field reads MUSKEGON.\n\nDuluth / Superior: MASSACHUSETTS, inbound, was reported at Superior Entry at 3:50 p.m. ET Dec. 26. Its AIS destination field reads CLEVELAND. MESABI MINER, outbound, was reported at Duluth Piers at 2:36 p.m. ET Dec. 26. Its AIS destination field reads GARY.\n\nSaginaw: no vessel reports from the last 24 hours were returned. That does not mean the waterway is empty."
+      },
+      {
+        "kicker": "The Levels Ledger",
+        "body": "Marquette C.G. (Lake Superior), NOAA station 9099018: 0.574 ft above Low Water Datum at 11:30 a.m. ET, preliminary data.\n\nHolland (Lake Michigan), NOAA station 9087031: 0.778 ft above Low Water Datum at 11:30 a.m. ET, preliminary data.\n\nHarbor Beach (Lake Huron), NOAA station 9075014: 0.863 ft above Low Water Datum at 11:30 a.m. ET, preliminary data.\n\nEssexville (Saginaw Bay, Lake Huron), NOAA station 9075035: 1.03 ft above Low Water Datum at 11:30 a.m. ET, preliminary data.\n\nFairport (Lake Erie), NOAA station 9063053: 2.188 ft above Low Water Datum at 11:30 a.m. ET, preliminary data.\n\nOswego (Lake Ontario), NOAA station 9052030: 1.69 ft above Low Water Datum at 11:30 a.m. ET, preliminary data.\n\nEach reading is one gauge above that lake's chart datum; it does not establish channel depth or vessel clearance."
+      },
+      {
+        "kicker": "Weather on the Water",
+        "body": "Lake Superior, NWS forecast issued 10:01 a.m. ET: \"A 29.8 inch low over the Belcher Islands in Hudson Bay dissipates today through tonight. Meanwhile, high pressure builds northward from the Great Plains, eventually merging with a 30.6 inch high over Quebec by early Monday morning.\"\n\nLake Michigan, NWS forecast issued 10:03 a.m. ET: \"No major changes to the going forecast this morning. High pressure around 30.2 inches will linger over the region into Monday.\"\n\nLake Huron, NWS forecast issued 9:56 a.m. ET: \"A weak low pressure system, 30.10 inches, over the Tennessee Valley brings some light rain/snow to the southern waterways through this evening. Seasonably mild temperatures linger this week with a gradual uptick in north-northeasterly winds by Tuesday.\"\n\nLake Erie, NWS forecast issued 9:38 a.m. ET: \"Low pressure 30.10 inches will move east across the Ohio Valley today with a lingering trough 30.10 inches lingering over the eastern Great Lakes through Tuesday. High pressure 30.20 inches will build east across the region Wednesday into Thursday.\"\n\nLake Ontario, NWS forecast issued 10:03 a.m. ET: \"A 30.4 inch area of high pressure near the Southeast coastline this evening will slide northward along the Atlantic coastline through tomorrow. A trough averaging 29.8 inches will then overspread the eastern Great Lakes from the Ohio Valley Sunday.\""
+      }
+    ],
+    "brief": "Capt. Henry Jackman opened the sequence at 11:34 p.m. ET Dec. 26. Herbert C. Jackson appeared at the same point 179 minutes later, also downbound.\n\nThe next entry in the group was Joseph L. Block at 3:15 a.m. ET. The last was Federal Minnesota at 10:24 a.m. ET.\n\nCapt. Henry Jackman also appeared in the previous edition. At 10:00 a.m. ET Dec. 26, the same name was listed downbound at Harbor Beach.\n\nAt Port Weller, Whitefish Bay and Algoma Buffalo both inbound\n\nThe two entries came 46 minutes apart.\n\nAt 10:34 a.m. ET, Whitefish Bay was listed inbound at Port Weller.\n\nThe entry for Algoma Buffalo came at 11:20 a.m. ET.\n\nEarlier, at 10:20 a.m. ET, CSL Tadoussac was listed outbound at Port Weller.\n\nAt the Watch Points\n\nSoo Locks: ALGOMA INTREPID, downbound, was reported at Soo Locks at 11:26 a.m. ET. Its AIS destination field reads TOLEDO. ALGOMA SAULT, downbound, was reported at Point Iroquois at 11:21 a.m. ET; BoatNerd estimates it at Soo Locks around 12:20 p.m. ET. Its AIS destination field reads HAMILTON. GARDNO, downbound, was reported at Soo Locks at 8:28 a.m. ET.\n\nPort Huron / St. Clair River: ALGOMA ENDEAVOUR, upbound, was reported at St. Clair at 11:40 a.m. ET; BoatNerd estimates it at Vantage Point / Port Huron around 12:36 p.m. ET. Its AIS destination field reads THUNDER BAY. CLYDE S VANENKEVORT, upbound, was reported at Grassy Island at 8:31 a.m. ET; BoatNerd estimates it at Vantage Point / Port Huron around 2:31 p.m. ET. Its AIS destination field reads SILVER BAY. ALBERT, upbound, was reported at Vantage Point / Port Huron at 10:35 p.m. ET Dec. 26. Its AIS destination field reads CHEBOYGAN.\n\nDetroit River: ALGOMA MARINER, downbound, was reported at Crib Light at 11:40 a.m. ET; BoatNerd estimates it at Dossin Museum / Detroit around 12:51 p.m. ET. UNDAUNTED, downbound, was reported at Vantage Point / Port Huron at 11:05 a.m. ET; BoatNerd estimates it at Dossin Museum / Detroit around 4:16 p.m. ET. Its AIS destination field reads MONROE. FEDERAL MINNESOTA, downbound, was reported at Dossin Museum / Detroit at 10:24 a.m. ET. Its AIS destination field reads CAMTR.\n\nWelland Canal: ALGOMA BUFFALO, inbound, was reported at Port Weller at 11:20 a.m. ET. Its AIS destination field reads MELDRUM BAY. WHITEFISH BAY, inbound, was reported at Port Weller at 10:34 a.m. ET. CSL TADOUSSAC, outbound, was reported at Port Weller at 10:20 a.m. ET. Its AIS destination field reads BOWMANVILLE.\n\nStraits of Mackinac: KAREN ANDRIE, eastbound, was reported at Straits of Mackinac at 10:23 a.m. ET. Its AIS destination field reads TOLEDO. H LEE WHITE, eastbound, was reported at Straits of Mackinac at 9:57 a.m. ET. Its AIS destination field reads MARQUETTE. GL OSTRANDER, westbound, was reported at Straits of Mackinac at 8:23 a.m. ET. Its AIS destination field reads MUSKEGON.\n\nDuluth / Superior: MASSACHUSETTS, inbound, was reported at Superior Entry at 3:50 p.m. ET Dec. 26. Its AIS destination field reads CLEVELAND. MESABI MINER, outbound, was reported at Duluth Piers at 2:36 p.m. ET Dec. 26. Its AIS destination field reads GARY.\n\nSaginaw: no vessel reports from the last 24 hours were returned. That does not mean the waterway is empty.\n\nThe Levels Ledger\n\nMarquette C.G. (Lake Superior), NOAA station 9099018: 0.574 ft above Low Water Datum at 11:30 a.m. ET, preliminary data.\n\nHolland (Lake Michigan), NOAA station 9087031: 0.778 ft above Low Water Datum at 11:30 a.m. ET, preliminary data.\n\nHarbor Beach (Lake Huron), NOAA station 9075014: 0.863 ft above Low Water Datum at 11:30 a.m. ET, preliminary data.\n\nEssexville (Saginaw Bay, Lake Huron), NOAA station 9075035: 1.03 ft above Low Water Datum at 11:30 a.m. ET, preliminary data.\n\nFairport (Lake Erie), NOAA station 9063053: 2.188 ft above Low Water Datum at 11:30 a.m. ET, preliminary data.\n\nOswego (Lake Ontario), NOAA station 9052030: 1.69 ft above Low Water Datum at 11:30 a.m. ET, preliminary data.\n\nEach reading is one gauge above that lake's chart datum; it does not establish channel depth or vessel clearance.\n\nWeather on the Water\n\nLake Superior, NWS forecast issued 10:01 a.m. ET: \"A 29.8 inch low over the Belcher Islands in Hudson Bay dissipates today through tonight. Meanwhile, high pressure builds northward from the Great Plains, eventually merging with a 30.6 inch high over Quebec by early Monday morning.\"\n\nLake Michigan, NWS forecast issued 10:03 a.m. ET: \"No major changes to the going forecast this morning. High pressure around 30.2 inches will linger over the region into Monday.\"\n\nLake Huron, NWS forecast issued 9:56 a.m. ET: \"A weak low pressure system, 30.10 inches, over the Tennessee Valley brings some light rain/snow to the southern waterways through this evening. Seasonably mild temperatures linger this week with a gradual uptick in north-northeasterly winds by Tuesday.\"\n\nLake Erie, NWS forecast issued 9:38 a.m. ET: \"Low pressure 30.10 inches will move east across the Ohio Valley today with a lingering trough 30.10 inches lingering over the eastern Great Lakes through Tuesday. High pressure 30.20 inches will build east across the region Wednesday into Thursday.\"\n\nLake Ontario, NWS forecast issued 10:03 a.m. ET: \"A 30.4 inch area of high pressure near the Southeast coastline this evening will slide northward along the Atlantic coastline through tomorrow. A trough averaging 29.8 inches will then overspread the eastern Great Lakes from the Ohio Valley Sunday.\"",
+    "tomorrow": "",
+    "wire": [
+      {
+        "url": "https://www.boatnerd.com/news/ship-traffic-resumes-soo-sees-last-upbound-saltie-of-the-season/",
+        "title": "Ship Traffic Resumes; Soo Sees Last Upbound Saltie of the Season",
+        "publishedAt": 1798333866000
+      }
+    ],
+    "dateline": "Bay City, Mich., December 27, 2026",
+    "issueDate": "December 27, 2026",
+    "issueNumber": 57,
+    "leadSubject": "FEDERAL MINNESOTA",
+    "spotlight": "",
+    "sources": {
+      "aisPassages": [
+        {
+          "port": "Soo Locks",
+          "count": 13
+        },
+        {
+          "port": "Port Huron / St. Clair River",
+          "count": 3
+        },
+        {
+          "port": "Detroit River",
+          "count": 14
+        },
+        {
+          "port": "Welland Canal",
+          "count": 7
+        },
+        {
+          "port": "Straits of Mackinac",
+          "count": 9
+        },
+        {
+          "port": "Duluth / Superior",
+          "count": 2
+        },
+        {
+          "port": "Saginaw",
+          "count": 0
+        }
+      ],
+      "portReports": []
+    },
+    "ledger": {
+      "publicationDate": "2026-12-27",
+      "builtAt": "2026-12-27T16:40:52.753Z",
+      "aisClock": {
+        "verified": true,
+        "newestAgeMinutes": 1,
+        "reason": null
+      },
+      "timeLabel": "ET",
+      "watchPoints": [
+        "Soo Locks",
+        "Port Huron / St. Clair River",
+        "Detroit River",
+        "Welland Canal",
+        "Straits of Mackinac",
+        "Duluth / Superior",
+        "Saginaw"
+      ],
+      "coverage": [
+        {
+          "port": "Soo Locks",
+          "state": "reported"
+        },
+        {
+          "port": "Port Huron / St. Clair River",
+          "state": "reported"
+        },
+        {
+          "port": "Detroit River",
+          "state": "reported"
+        },
+        {
+          "port": "Welland Canal",
+          "state": "reported"
+        },
+        {
+          "port": "Straits of Mackinac",
+          "state": "reported"
+        },
+        {
+          "port": "Duluth / Superior",
+          "state": "reported"
+        },
+        {
+          "port": "Saginaw",
+          "state": "empty"
+        }
+      ],
+      "conflicts": 0,
+      "vessels": [
+        {
+          "kind": "vessel-estimate",
+          "port": "Port Huron / St. Clair River",
+          "vessel": "ALGOMA ENDEAVOUR",
+          "direction": "Upbound",
+          "location": "St. Clair",
+          "reportedAt": 1798389600000,
+          "reportedRaw": "12-27-2026 11:40",
+          "watchPoint": "Vantage Point / Port Huron",
+          "etaAt": 1798392960000,
+          "etaRaw": "12-27-2026 12:36",
+          "aisDestination": "THUNDER BAY",
+          "source": "BoatNerd AIS passages",
+          "id": "v1",
+          "text": "ALGOMA ENDEAVOUR, upbound, was reported at St. Clair at 11:40 a.m. ET; BoatNerd estimates it at Vantage Point / Port Huron around 12:36 p.m. ET. Its AIS destination field reads THUNDER BAY."
+        },
+        {
+          "kind": "vessel-estimate",
+          "port": "Detroit River",
+          "vessel": "ALGOMA MARINER",
+          "direction": "Downbound",
+          "location": "Crib Light",
+          "reportedAt": 1798389600000,
+          "reportedRaw": "12-27-2026 11:40",
+          "watchPoint": "Dossin Museum / Detroit",
+          "etaAt": 1798393860000,
+          "etaRaw": "12-27-2026 12:51",
+          "aisDestination": "",
+          "source": "BoatNerd AIS passages",
+          "id": "v2",
+          "text": "ALGOMA MARINER, downbound, was reported at Crib Light at 11:40 a.m. ET; BoatNerd estimates it at Dossin Museum / Detroit around 12:51 p.m. ET."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Soo Locks",
+          "vessel": "ALGOMA INTREPID",
+          "direction": "Downbound",
+          "location": "Soo Locks",
+          "reportedAt": 1798388760000,
+          "reportedRaw": "12-27-2026 11:26",
+          "aisDestination": "TOLEDO",
+          "source": "BoatNerd AIS passages",
+          "id": "v3",
+          "text": "ALGOMA INTREPID, downbound, was reported at Soo Locks at 11:26 a.m. ET. Its AIS destination field reads TOLEDO."
+        },
+        {
+          "kind": "vessel-estimate",
+          "port": "Soo Locks",
+          "vessel": "ALGOMA SAULT",
+          "direction": "Downbound",
+          "location": "Point Iroquois",
+          "reportedAt": 1798388460000,
+          "reportedRaw": "12-27-2026 11:21",
+          "watchPoint": "Soo Locks",
+          "etaAt": 1798392000000,
+          "etaRaw": "12-27-2026 12:20",
+          "aisDestination": "HAMILTON",
+          "source": "BoatNerd AIS passages",
+          "id": "v4",
+          "text": "ALGOMA SAULT, downbound, was reported at Point Iroquois at 11:21 a.m. ET; BoatNerd estimates it at Soo Locks around 12:20 p.m. ET. Its AIS destination field reads HAMILTON."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Welland Canal",
+          "vessel": "ALGOMA BUFFALO",
+          "direction": "Inbound",
+          "location": "Port Weller",
+          "reportedAt": 1798388400000,
+          "reportedRaw": "12-27-2026 11:20",
+          "aisDestination": "MELDRUM BAY",
+          "source": "BoatNerd AIS passages",
+          "id": "v5",
+          "text": "ALGOMA BUFFALO, inbound, was reported at Port Weller at 11:20 a.m. ET. Its AIS destination field reads MELDRUM BAY."
+        },
+        {
+          "kind": "vessel-estimate",
+          "port": "Detroit River",
+          "vessel": "UNDAUNTED",
+          "direction": "Downbound",
+          "location": "Vantage Point / Port Huron",
+          "reportedAt": 1798387500000,
+          "reportedRaw": "12-27-2026 11:05",
+          "watchPoint": "Dossin Museum / Detroit",
+          "etaAt": 1798406160000,
+          "etaRaw": "12-27-2026 16:16",
+          "aisDestination": "MONROE",
+          "source": "BoatNerd AIS passages",
+          "id": "v6",
+          "text": "UNDAUNTED, downbound, was reported at Vantage Point / Port Huron at 11:05 a.m. ET; BoatNerd estimates it at Dossin Museum / Detroit around 4:16 p.m. ET. Its AIS destination field reads MONROE."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Welland Canal",
+          "vessel": "WHITEFISH BAY",
+          "direction": "Inbound",
+          "location": "Port Weller",
+          "reportedAt": 1798385640000,
+          "reportedRaw": "12-27-2026 10:34",
+          "aisDestination": "",
+          "source": "BoatNerd AIS passages",
+          "id": "v7",
+          "text": "WHITEFISH BAY, inbound, was reported at Port Weller at 10:34 a.m. ET."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Detroit River",
+          "vessel": "FEDERAL MINNESOTA",
+          "direction": "Downbound",
+          "location": "Dossin Museum / Detroit",
+          "reportedAt": 1798385040000,
+          "reportedRaw": "12-27-2026 10:24",
+          "aisDestination": "CAMTR",
+          "source": "BoatNerd AIS passages",
+          "id": "v8",
+          "text": "FEDERAL MINNESOTA, downbound, was reported at Dossin Museum / Detroit at 10:24 a.m. ET. Its AIS destination field reads CAMTR."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Straits of Mackinac",
+          "vessel": "KAREN ANDRIE",
+          "direction": "Eastbound",
+          "location": "Straits of Mackinac",
+          "reportedAt": 1798384980000,
+          "reportedRaw": "12-27-2026 10:23",
+          "aisDestination": "TOLEDO",
+          "source": "BoatNerd AIS passages",
+          "id": "v9",
+          "text": "KAREN ANDRIE, eastbound, was reported at Straits of Mackinac at 10:23 a.m. ET. Its AIS destination field reads TOLEDO."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Welland Canal",
+          "vessel": "CSL TADOUSSAC",
+          "direction": "Outbound",
+          "location": "Port Weller",
+          "reportedAt": 1798384800000,
+          "reportedRaw": "12-27-2026 10:20",
+          "aisDestination": "BOWMANVILLE",
+          "source": "BoatNerd AIS passages",
+          "id": "v10",
+          "text": "CSL TADOUSSAC, outbound, was reported at Port Weller at 10:20 a.m. ET. Its AIS destination field reads BOWMANVILLE."
+        },
+        {
+          "kind": "vessel-estimate",
+          "port": "Detroit River",
+          "vessel": "SAMUEL RISLEY",
+          "direction": "Upbound",
+          "location": "South East Shoal",
+          "reportedAt": 1798384380000,
+          "reportedRaw": "12-27-2026 10:13",
+          "watchPoint": "Dossin Museum / Detroit",
+          "etaAt": 1798414500000,
+          "etaRaw": "12-27-2026 18:35",
+          "aisDestination": "ATON",
+          "source": "BoatNerd AIS passages",
+          "id": "v11",
+          "text": "SAMUEL RISLEY, upbound, was reported at South East Shoal at 10:13 a.m. ET; BoatNerd estimates it at Dossin Museum / Detroit around 6:35 p.m. ET. Its AIS destination field reads ATON."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Straits of Mackinac",
+          "vessel": "H LEE WHITE",
+          "direction": "Eastbound",
+          "location": "Straits of Mackinac",
+          "reportedAt": 1798383420000,
+          "reportedRaw": "12-27-2026 09:57",
+          "aisDestination": "MARQUETTE",
+          "source": "BoatNerd AIS passages",
+          "id": "v12",
+          "text": "H LEE WHITE, eastbound, was reported at Straits of Mackinac at 9:57 a.m. ET. Its AIS destination field reads MARQUETTE."
+        },
+        {
+          "kind": "vessel-estimate",
+          "port": "Detroit River",
+          "vessel": "LEO A. MCARTHUR",
+          "direction": "Upbound",
+          "location": "South East Shoal",
+          "reportedAt": 1798383000000,
+          "reportedRaw": "12-27-2026 09:50",
+          "watchPoint": "Dossin Museum / Detroit",
+          "etaAt": 1798408200000,
+          "etaRaw": "12-27-2026 16:50",
+          "aisDestination": "DETROIT",
+          "source": "BoatNerd AIS passages",
+          "id": "v13",
+          "text": "LEO A. MCARTHUR, upbound, was reported at South East Shoal at 9:50 a.m. ET; BoatNerd estimates it at Dossin Museum / Detroit around 4:50 p.m. ET. Its AIS destination field reads DETROIT."
+        },
+        {
+          "kind": "vessel-estimate",
+          "port": "Detroit River",
+          "vessel": "CSL WELLAND",
+          "direction": "Upbound",
+          "location": "South East Shoal",
+          "reportedAt": 1798382340000,
+          "reportedRaw": "12-27-2026 09:39",
+          "watchPoint": "Dossin Museum / Detroit",
+          "etaAt": 1798399440000,
+          "etaRaw": "12-27-2026 14:24",
+          "aisDestination": "CHICAGO",
+          "source": "BoatNerd AIS passages",
+          "id": "v14",
+          "text": "CSL WELLAND, upbound, was reported at South East Shoal at 9:39 a.m. ET; BoatNerd estimates it at Dossin Museum / Detroit around 2:24 p.m. ET. Its AIS destination field reads CHICAGO."
+        },
+        {
+          "kind": "vessel-estimate",
+          "port": "Port Huron / St. Clair River",
+          "vessel": "CLYDE S VANENKEVORT",
+          "direction": "Upbound",
+          "location": "Grassy Island",
+          "reportedAt": 1798378260000,
+          "reportedRaw": "12-27-2026 08:31",
+          "watchPoint": "Vantage Point / Port Huron",
+          "etaAt": 1798399860000,
+          "etaRaw": "12-27-2026 14:31",
+          "aisDestination": "SILVER BAY",
+          "source": "BoatNerd AIS passages",
+          "id": "v15",
+          "text": "CLYDE S VANENKEVORT, upbound, was reported at Grassy Island at 8:31 a.m. ET; BoatNerd estimates it at Vantage Point / Port Huron around 2:31 p.m. ET. Its AIS destination field reads SILVER BAY."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Soo Locks",
+          "vessel": "GARDNO",
+          "direction": "Downbound",
+          "location": "Soo Locks",
+          "reportedAt": 1798378080000,
+          "reportedRaw": "12-27-2026 08:28",
+          "aisDestination": "",
+          "source": "BoatNerd AIS passages",
+          "id": "v16",
+          "text": "GARDNO, downbound, was reported at Soo Locks at 8:28 a.m. ET."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Straits of Mackinac",
+          "vessel": "GL OSTRANDER",
+          "direction": "Westbound",
+          "location": "Straits of Mackinac",
+          "reportedAt": 1798377780000,
+          "reportedRaw": "12-27-2026 08:23",
+          "aisDestination": "MUSKEGON",
+          "source": "BoatNerd AIS passages",
+          "id": "v17",
+          "text": "GL OSTRANDER, westbound, was reported at Straits of Mackinac at 8:23 a.m. ET. Its AIS destination field reads MUSKEGON."
+        },
+        {
+          "kind": "vessel-estimate",
+          "port": "Detroit River",
+          "vessel": "ONTARIO VENTURE",
+          "direction": "Upbound",
+          "location": "South East Shoal",
+          "reportedAt": 1798376640000,
+          "reportedRaw": "12-27-2026 08:04",
+          "watchPoint": "Dossin Museum / Detroit",
+          "etaAt": 1798395000000,
+          "etaRaw": "12-27-2026 13:10",
+          "aisDestination": "TOLEDO",
+          "source": "BoatNerd AIS passages",
+          "id": "v18",
+          "text": "ONTARIO VENTURE, upbound, was reported at South East Shoal at 8:04 a.m. ET; BoatNerd estimates it at Dossin Museum / Detroit around 1:10 p.m. ET. Its AIS destination field reads TOLEDO."
+        },
+        {
+          "kind": "vessel-estimate",
+          "port": "Soo Locks",
+          "vessel": "PAUL R TREGURTHA",
+          "direction": "Downbound",
+          "location": "Downbound Keweenaw",
+          "reportedAt": 1798373820000,
+          "reportedRaw": "12-27-2026 07:17",
+          "watchPoint": "Soo Locks",
+          "etaAt": 1798416300000,
+          "etaRaw": "12-27-2026 19:05",
+          "aisDestination": "BURNS HARBOR",
+          "source": "BoatNerd AIS passages",
+          "id": "v19",
+          "text": "PAUL R TREGURTHA, downbound, was reported at Downbound Keweenaw at 7:17 a.m. ET; BoatNerd estimates it at Soo Locks around 7:05 p.m. ET. Its AIS destination field reads BURNS HARBOR."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Welland Canal",
+          "vessel": "ALGOMA INNOVATOR",
+          "direction": "Inbound",
+          "location": "Port Weller",
+          "reportedAt": 1798373280000,
+          "reportedRaw": "12-27-2026 07:08",
+          "aisDestination": "THUNDER BAY",
+          "source": "BoatNerd AIS passages",
+          "id": "v20",
+          "text": "ALGOMA INNOVATOR, inbound, was reported at Port Weller at 7:08 a.m. ET. Its AIS destination field reads THUNDER BAY."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Soo Locks",
+          "vessel": "HON JAMES L OBERSTAR",
+          "direction": "Upbound",
+          "location": "Soo Locks",
+          "reportedAt": 1798372620000,
+          "reportedRaw": "12-27-2026 06:57",
+          "aisDestination": "MARQUETTE",
+          "source": "BoatNerd AIS passages",
+          "id": "v21",
+          "text": "HON JAMES L OBERSTAR, upbound, was reported at Soo Locks at 6:57 a.m. ET. Its AIS destination field reads MARQUETTE."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Soo Locks",
+          "vessel": "WAISKA PILOT",
+          "direction": "Downbound",
+          "location": "Soo Locks",
+          "reportedAt": 1798369440000,
+          "reportedRaw": "12-27-2026 06:04",
+          "aisDestination": "",
+          "source": "BoatNerd AIS passages",
+          "id": "v22",
+          "text": "WAISKA PILOT, downbound, was reported at Soo Locks at 6:04 a.m. ET."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Soo Locks",
+          "vessel": "WILFRED SYKES",
+          "direction": "Upbound",
+          "location": "Soo Locks",
+          "reportedAt": 1798362420000,
+          "reportedRaw": "12-27-2026 04:07",
+          "aisDestination": "",
+          "source": "BoatNerd AIS passages",
+          "id": "v23",
+          "text": "WILFRED SYKES, upbound, was reported at Soo Locks at 4:07 a.m. ET."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Detroit River",
+          "vessel": "JOSEPH L BLOCK",
+          "direction": "Downbound",
+          "location": "Dossin Museum / Detroit",
+          "reportedAt": 1798359300000,
+          "reportedRaw": "12-27-2026 03:15",
+          "aisDestination": "",
+          "source": "BoatNerd AIS passages",
+          "id": "v24",
+          "text": "JOSEPH L BLOCK, downbound, was reported at Dossin Museum / Detroit at 3:15 a.m. ET."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Soo Locks",
+          "vessel": "AMERICAN INTEGRITY",
+          "direction": "Upbound",
+          "location": "Soo Locks",
+          "reportedAt": 1798359240000,
+          "reportedRaw": "12-27-2026 03:14",
+          "aisDestination": "TWO HARBORS",
+          "source": "BoatNerd AIS passages",
+          "id": "v25",
+          "text": "AMERICAN INTEGRITY, upbound, was reported at Soo Locks at 3:14 a.m. ET. Its AIS destination field reads TWO HARBORS."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Detroit River",
+          "vessel": "HERBERT C JACKSON",
+          "direction": "Downbound",
+          "location": "Dossin Museum / Detroit",
+          "reportedAt": 1798356780000,
+          "reportedRaw": "12-27-2026 02:33",
+          "aisDestination": "",
+          "source": "BoatNerd AIS passages",
+          "id": "v26",
+          "text": "HERBERT C JACKSON, downbound, was reported at Dossin Museum / Detroit at 2:33 a.m. ET."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Straits of Mackinac",
+          "vessel": "CSL ASSINIBOINE",
+          "direction": "Westbound",
+          "location": "Straits of Mackinac",
+          "reportedAt": 1798353840000,
+          "reportedRaw": "12-27-2026 01:44",
+          "aisDestination": "",
+          "source": "BoatNerd AIS passages",
+          "id": "v27",
+          "text": "CSL ASSINIBOINE, westbound, was reported at Straits of Mackinac at 1:44 a.m. ET."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Welland Canal",
+          "vessel": "ALGOSOLIS",
+          "direction": "Inbound",
+          "location": "Port Weller",
+          "reportedAt": 1798349460000,
+          "reportedRaw": "12-27-2026 00:31",
+          "aisDestination": "CA NAN",
+          "source": "BoatNerd AIS passages",
+          "id": "v28",
+          "text": "ALGOSOLIS, inbound, was reported at Port Weller at 12:31 a.m. ET. Its AIS destination field reads CA NAN."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Straits of Mackinac",
+          "vessel": "MARK W. BARKER",
+          "direction": "Westbound",
+          "location": "Straits of Mackinac",
+          "reportedAt": 1798346580000,
+          "reportedRaw": "12-26-2026 23:43",
+          "aisDestination": "GREEN BAY",
+          "source": "BoatNerd AIS passages",
+          "id": "v29",
+          "text": "MARK W. BARKER, westbound, was reported at Straits of Mackinac at 11:43 p.m. ET Dec. 26. Its AIS destination field reads GREEN BAY."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Detroit River",
+          "vessel": "CAPT. HENRY JACKMAN",
+          "direction": "Downbound",
+          "location": "Dossin Museum / Detroit",
+          "reportedAt": 1798346040000,
+          "reportedRaw": "12-26-2026 23:34",
+          "aisDestination": "BAIE COMEAU",
+          "source": "BoatNerd AIS passages",
+          "id": "v30",
+          "text": "CAPT. HENRY JACKMAN, downbound, was reported at Dossin Museum / Detroit at 11:34 p.m. ET Dec. 26. Its AIS destination field reads BAIE COMEAU."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Soo Locks",
+          "vessel": "KATHY MCKEIL",
+          "direction": "Upbound",
+          "location": "Soo Locks",
+          "reportedAt": 1798344660000,
+          "reportedRaw": "12-26-2026 23:11",
+          "aisDestination": "CATHU",
+          "source": "BoatNerd AIS passages",
+          "id": "v31",
+          "text": "KATHY MCKEIL, upbound, was reported at Soo Locks at 11:11 p.m. ET Dec. 26. Its AIS destination field reads CATHU."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Port Huron / St. Clair River",
+          "vessel": "ALBERT",
+          "direction": "Upbound",
+          "location": "Vantage Point / Port Huron",
+          "reportedAt": 1798342500000,
+          "reportedRaw": "12-26-2026 22:35",
+          "aisDestination": "CHEBOYGAN",
+          "source": "BoatNerd AIS passages",
+          "id": "v32",
+          "text": "ALBERT, upbound, was reported at Vantage Point / Port Huron at 10:35 p.m. ET Dec. 26. Its AIS destination field reads CHEBOYGAN."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Soo Locks",
+          "vessel": "W I SCOTT PURVIS",
+          "direction": "Downbound",
+          "location": "Soo Locks",
+          "reportedAt": 1798332060000,
+          "reportedRaw": "12-26-2026 19:41",
+          "aisDestination": "CA SSM",
+          "source": "BoatNerd AIS passages",
+          "id": "v33",
+          "text": "W I SCOTT PURVIS, downbound, was reported at Soo Locks at 7:41 p.m. ET Dec. 26. Its AIS destination field reads CA SSM."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Detroit River",
+          "vessel": "ALGOMA DISCOVERY",
+          "direction": "Downbound",
+          "location": "Dossin Museum / Detroit",
+          "reportedAt": 1798331100000,
+          "reportedRaw": "12-26-2026 19:25",
+          "aisDestination": "SOREL",
+          "source": "BoatNerd AIS passages",
+          "id": "v34",
+          "text": "ALGOMA DISCOVERY, downbound, was reported at Dossin Museum / Detroit at 7:25 p.m. ET Dec. 26. Its AIS destination field reads SOREL."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Detroit River",
+          "vessel": "RADCLIFFE R LATIMER",
+          "direction": "Downbound",
+          "location": "Dossin Museum / Detroit",
+          "reportedAt": 1798328100000,
+          "reportedRaw": "12-26-2026 18:35",
+          "aisDestination": "QUEBEC CITY",
+          "source": "BoatNerd AIS passages",
+          "id": "v35",
+          "text": "RADCLIFFE R LATIMER, downbound, was reported at Dossin Museum / Detroit at 6:35 p.m. ET Dec. 26. Its AIS destination field reads QUEBEC CITY."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Straits of Mackinac",
+          "vessel": "PRIME",
+          "direction": "Westbound",
+          "location": "Straits of Mackinac",
+          "reportedAt": 1798322820000,
+          "reportedRaw": "12-26-2026 17:07",
+          "aisDestination": "US GRB",
+          "source": "BoatNerd AIS passages",
+          "id": "v36",
+          "text": "PRIME, westbound, was reported at Straits of Mackinac at 5:07 p.m. ET Dec. 26. Its AIS destination field reads US GRB."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Soo Locks",
+          "vessel": "MIEDWIE",
+          "direction": "Upbound",
+          "location": "Soo Locks",
+          "reportedAt": 1798322340000,
+          "reportedRaw": "12-26-2026 16:59",
+          "aisDestination": "CA SSM",
+          "source": "BoatNerd AIS passages",
+          "id": "v37",
+          "text": "MIEDWIE, upbound, was reported at Soo Locks at 4:59 p.m. ET Dec. 26. Its AIS destination field reads CA SSM."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Straits of Mackinac",
+          "vessel": "AMERICAN MARINER",
+          "direction": "Westbound",
+          "location": "Straits of Mackinac",
+          "reportedAt": 1798320780000,
+          "reportedRaw": "12-26-2026 16:33",
+          "aisDestination": "INDIANA HARBOR",
+          "source": "BoatNerd AIS passages",
+          "id": "v38",
+          "text": "AMERICAN MARINER, westbound, was reported at Straits of Mackinac at 4:33 p.m. ET Dec. 26. Its AIS destination field reads INDIANA HARBOR."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Detroit River",
+          "vessel": "LEE A. TREGURTHA",
+          "direction": "Downbound",
+          "location": "Dossin Museum / Detroit",
+          "reportedAt": 1798320060000,
+          "reportedRaw": "12-26-2026 16:21",
+          "aisDestination": "TOLEDO",
+          "source": "BoatNerd AIS passages",
+          "id": "v39",
+          "text": "LEE A. TREGURTHA, downbound, was reported at Dossin Museum / Detroit at 4:21 p.m. ET Dec. 26. Its AIS destination field reads TOLEDO."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Welland Canal",
+          "vessel": "FLORENCE SPIRIT",
+          "direction": "Inbound",
+          "location": "Port Weller",
+          "reportedAt": 1798319100000,
+          "reportedRaw": "12-26-2026 16:05",
+          "aisDestination": "",
+          "source": "BoatNerd AIS passages",
+          "id": "v40",
+          "text": "FLORENCE SPIRIT, inbound, was reported at Port Weller at 4:05 p.m. ET Dec. 26."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Duluth / Superior",
+          "vessel": "MASSACHUSETTS",
+          "direction": "Inbound",
+          "location": "Superior Entry",
+          "reportedAt": 1798318200000,
+          "reportedRaw": "12-26-2026 15:50",
+          "aisDestination": "CLEVELAND",
+          "source": "BoatNerd AIS passages",
+          "id": "v41",
+          "text": "MASSACHUSETTS, inbound, was reported at Superior Entry at 3:50 p.m. ET Dec. 26. Its AIS destination field reads CLEVELAND."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Straits of Mackinac",
+          "vessel": "JOHN J. BOLAND",
+          "direction": "Westbound",
+          "location": "Straits of Mackinac",
+          "reportedAt": 1798316640000,
+          "reportedRaw": "12-26-2026 15:24",
+          "aisDestination": "INDIANA HARBOR",
+          "source": "BoatNerd AIS passages",
+          "id": "v42",
+          "text": "JOHN J. BOLAND, westbound, was reported at Straits of Mackinac at 3:24 p.m. ET Dec. 26. Its AIS destination field reads INDIANA HARBOR."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Duluth / Superior",
+          "vessel": "MESABI MINER",
+          "direction": "Outbound",
+          "location": "Duluth Piers",
+          "reportedAt": 1798313760000,
+          "reportedRaw": "12-26-2026 14:36",
+          "aisDestination": "GARY",
+          "source": "BoatNerd AIS passages",
+          "id": "v43",
+          "text": "MESABI MINER, outbound, was reported at Duluth Piers at 2:36 p.m. ET Dec. 26. Its AIS destination field reads GARY."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Straits of Mackinac",
+          "vessel": "EDWIN H. GOTT",
+          "direction": "Westbound",
+          "location": "Straits of Mackinac",
+          "reportedAt": 1798312560000,
+          "reportedRaw": "12-26-2026 14:16",
+          "aisDestination": "GARY",
+          "source": "BoatNerd AIS passages",
+          "id": "v44",
+          "text": "EDWIN H. GOTT, westbound, was reported at Straits of Mackinac at 2:16 p.m. ET Dec. 26. Its AIS destination field reads GARY."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Soo Locks",
+          "vessel": "NORTHERN VENTURE",
+          "direction": "Upbound",
+          "location": "Soo Locks",
+          "reportedAt": 1798312200000,
+          "reportedRaw": "12-26-2026 14:10",
+          "aisDestination": "THUNDER BAY",
+          "source": "BoatNerd AIS passages",
+          "id": "v45",
+          "text": "NORTHERN VENTURE, upbound, was reported at Soo Locks at 2:10 p.m. ET Dec. 26. Its AIS destination field reads THUNDER BAY."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Detroit River",
+          "vessel": "FINNBORG",
+          "direction": "Downbound",
+          "location": "Dossin Museum / Detroit",
+          "reportedAt": 1798310940000,
+          "reportedRaw": "12-26-2026 13:49",
+          "aisDestination": "CAMTR",
+          "source": "BoatNerd AIS passages",
+          "id": "v46",
+          "text": "FINNBORG, downbound, was reported at Dossin Museum / Detroit at 1:49 p.m. ET Dec. 26. Its AIS destination field reads CAMTR."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Welland Canal",
+          "vessel": "CSL NIAGARA",
+          "direction": "Inbound",
+          "location": "Port Weller",
+          "reportedAt": 1798309740000,
+          "reportedRaw": "12-26-2026 13:29",
+          "aisDestination": "SUPERIOR",
+          "source": "BoatNerd AIS passages",
+          "id": "v47",
+          "text": "CSL NIAGARA, inbound, was reported at Port Weller at 1:29 p.m. ET Dec. 26. Its AIS destination field reads SUPERIOR."
+        },
+        {
+          "kind": "vessel-report",
+          "port": "Soo Locks",
+          "vessel": "BURNS HARBOR",
+          "direction": "Upbound",
+          "location": "Soo Locks",
+          "reportedAt": 1798303620000,
+          "reportedRaw": "12-26-2026 11:47",
+          "aisDestination": "SILVER BAY",
+          "source": "BoatNerd AIS passages",
+          "id": "v48",
+          "text": "BURNS HARBOR, upbound, was reported at Soo Locks at 11:47 a.m. ET Dec. 26. Its AIS destination field reads SILVER BAY."
+        }
+      ],
+      "levels": [
+        {
+          "id": "l1",
+          "kind": "water-level",
+          "station": "Marquette C.G.",
+          "stationId": "9099018",
+          "lake": "Lake Superior",
+          "value": "0.574",
+          "observedAt": 1798389000000,
+          "preliminary": true,
+          "source": "NOAA CO-OPS",
+          "text": "Marquette C.G. (Lake Superior), NOAA station 9099018: 0.574 ft above Low Water Datum at 11:30 a.m. ET, preliminary data."
+        },
+        {
+          "id": "l2",
+          "kind": "water-level",
+          "station": "Holland",
+          "stationId": "9087031",
+          "lake": "Lake Michigan",
+          "value": "0.778",
+          "observedAt": 1798389000000,
+          "preliminary": true,
+          "source": "NOAA CO-OPS",
+          "text": "Holland (Lake Michigan), NOAA station 9087031: 0.778 ft above Low Water Datum at 11:30 a.m. ET, preliminary data."
+        },
+        {
+          "id": "l3",
+          "kind": "water-level",
+          "station": "Harbor Beach",
+          "stationId": "9075014",
+          "lake": "Lake Huron",
+          "value": "0.863",
+          "observedAt": 1798389000000,
+          "preliminary": true,
+          "source": "NOAA CO-OPS",
+          "text": "Harbor Beach (Lake Huron), NOAA station 9075014: 0.863 ft above Low Water Datum at 11:30 a.m. ET, preliminary data."
+        },
+        {
+          "id": "l4",
+          "kind": "water-level",
+          "station": "Essexville",
+          "stationId": "9075035",
+          "lake": "Saginaw Bay, Lake Huron",
+          "value": "1.03",
+          "observedAt": 1798389000000,
+          "preliminary": true,
+          "source": "NOAA CO-OPS",
+          "text": "Essexville (Saginaw Bay, Lake Huron), NOAA station 9075035: 1.03 ft above Low Water Datum at 11:30 a.m. ET, preliminary data."
+        },
+        {
+          "id": "l5",
+          "kind": "water-level",
+          "station": "Fairport",
+          "stationId": "9063053",
+          "lake": "Lake Erie",
+          "value": "2.188",
+          "observedAt": 1798389000000,
+          "preliminary": true,
+          "source": "NOAA CO-OPS",
+          "text": "Fairport (Lake Erie), NOAA station 9063053: 2.188 ft above Low Water Datum at 11:30 a.m. ET, preliminary data."
+        },
+        {
+          "id": "l6",
+          "kind": "water-level",
+          "station": "Oswego",
+          "stationId": "9052030",
+          "lake": "Lake Ontario",
+          "value": "1.69",
+          "observedAt": 1798389000000,
+          "preliminary": true,
+          "source": "NOAA CO-OPS",
+          "text": "Oswego (Lake Ontario), NOAA station 9052030: 1.69 ft above Low Water Datum at 11:30 a.m. ET, preliminary data."
+        }
+      ],
+      "weather": [
+        {
+          "kind": "forecast",
+          "lake": "Lake Superior",
+          "issuedAt": 1798383660000,
+          "excerpt": "A 29.8 inch low over the Belcher Islands in Hudson Bay dissipates today through tonight. Meanwhile, high pressure builds northward from the Great Plains, eventually merging with a 30.6 inch high over Quebec by early Monday morning.",
+          "source": "NWS open lakes forecast",
+          "text": "Lake Superior, NWS forecast issued 10:01 a.m. ET: \"A 29.8 inch low over the Belcher Islands in Hudson Bay dissipates today through tonight. Meanwhile, high pressure builds northward from the Great Plains, eventually merging with a 30.6 inch high over Quebec by early Monday morning.\"",
+          "id": "w1"
+        },
+        {
+          "kind": "forecast",
+          "lake": "Lake Michigan",
+          "issuedAt": 1798383780000,
+          "excerpt": "No major changes to the going forecast this morning. High pressure around 30.2 inches will linger over the region into Monday.",
+          "source": "NWS open lakes forecast",
+          "text": "Lake Michigan, NWS forecast issued 10:03 a.m. ET: \"No major changes to the going forecast this morning. High pressure around 30.2 inches will linger over the region into Monday.\"",
+          "id": "w2"
+        },
+        {
+          "kind": "forecast",
+          "lake": "Lake Huron",
+          "issuedAt": 1798383360000,
+          "excerpt": "A weak low pressure system, 30.10 inches, over the Tennessee Valley brings some light rain/snow to the southern waterways through this evening. Seasonably mild temperatures linger this week with a gradual uptick in north-northeasterly winds by Tuesday.",
+          "source": "NWS open lakes forecast",
+          "text": "Lake Huron, NWS forecast issued 9:56 a.m. ET: \"A weak low pressure system, 30.10 inches, over the Tennessee Valley brings some light rain/snow to the southern waterways through this evening. Seasonably mild temperatures linger this week with a gradual uptick in north-northeasterly winds by Tuesday.\"",
+          "id": "w3"
+        },
+        {
+          "kind": "forecast",
+          "lake": "Lake Erie",
+          "issuedAt": 1798382280000,
+          "excerpt": "Low pressure 30.10 inches will move east across the Ohio Valley today with a lingering trough 30.10 inches lingering over the eastern Great Lakes through Tuesday. High pressure 30.20 inches will build east across the region Wednesday into Thursday.",
+          "source": "NWS open lakes forecast",
+          "text": "Lake Erie, NWS forecast issued 9:38 a.m. ET: \"Low pressure 30.10 inches will move east across the Ohio Valley today with a lingering trough 30.10 inches lingering over the eastern Great Lakes through Tuesday. High pressure 30.20 inches will build east across the region Wednesday into Thursday.\"",
+          "id": "w4"
+        },
+        {
+          "kind": "forecast",
+          "lake": "Lake Ontario",
+          "issuedAt": 1798383780000,
+          "excerpt": "A 30.4 inch area of high pressure near the Southeast coastline this evening will slide northward along the Atlantic coastline through tomorrow. A trough averaging 29.8 inches will then overspread the eastern Great Lakes from the Ohio Valley Sunday.",
+          "source": "NWS open lakes forecast",
+          "text": "Lake Ontario, NWS forecast issued 10:03 a.m. ET: \"A 30.4 inch area of high pressure near the Southeast coastline this evening will slide northward along the Atlantic coastline through tomorrow. A trough averaging 29.8 inches will then overspread the eastern Great Lakes from the Ohio Valley Sunday.\"",
+          "id": "w5"
+        }
+      ],
+      "pairs": [
+        {
+          "currentId": "v2",
+          "date": "2026-12-26",
+          "priorId": "v16",
+          "vessel": "ALGOMA MARINER",
+          "location": "Soo Locks",
+          "direction": "Downbound",
+          "reportedAt": 1798294200000,
+          "reportedRaw": "12-26-2026 09:10"
+        },
+        {
+          "currentId": "v8",
+          "date": "2026-12-26",
+          "priorId": "v18",
+          "vessel": "FEDERAL MINNESOTA",
+          "location": "Soo Locks",
+          "direction": "Downbound",
+          "reportedAt": 1798289520000,
+          "reportedRaw": "12-26-2026 07:52"
+        },
+        {
+          "currentId": "v30",
+          "date": "2026-12-26",
+          "priorId": "v12",
+          "vessel": "CAPT. HENRY JACKMAN",
+          "location": "Harbor Beach",
+          "direction": "Downbound",
+          "reportedAt": 1798297200000,
+          "reportedRaw": "12-26-2026 10:00"
+        },
+        {
+          "currentId": "v32",
+          "date": "2026-12-26",
+          "priorId": "v2",
+          "vessel": "ALBERT",
+          "location": "Detroit River Light",
+          "direction": "Upbound",
+          "reportedAt": 1798300500000,
+          "reportedRaw": "12-26-2026 10:55"
+        },
+        {
+          "currentId": "v34",
+          "date": "2026-12-26",
+          "priorId": "v10",
+          "vessel": "ALGOMA DISCOVERY",
+          "location": "Harbor Beach",
+          "direction": "Downbound",
+          "reportedAt": 1798299060000,
+          "reportedRaw": "12-26-2026 10:31"
+        },
+        {
+          "currentId": "v35",
+          "date": "2026-12-26",
+          "priorId": "v13",
+          "vessel": "RADCLIFFE R LATIMER",
+          "location": "Harbor Beach",
+          "direction": "Downbound",
+          "reportedAt": 1798296120000,
+          "reportedRaw": "12-26-2026 09:42"
+        },
+        {
+          "currentId": "v46",
+          "date": "2026-12-26",
+          "priorId": "v3",
+          "vessel": "FINNBORG",
+          "location": "Algonac",
+          "direction": "Downbound",
+          "reportedAt": 1798300500000,
+          "reportedRaw": "12-26-2026 10:55"
+        }
+      ],
+      "news": [
+        {
+          "url": "https://www.boatnerd.com/news/ship-traffic-resumes-soo-sees-last-upbound-saltie-of-the-season/",
+          "title": "Ship Traffic Resumes; Soo Sees Last Upbound Saltie of the Season",
+          "publishedAt": 1798333866000
+        }
+      ]
+    },
+    "generated_at": "2026-12-27T16:40:52.753Z",
+    "editorial": {
+      "mode": "fact-ledger",
+      "lead": {
+        "id": "v8",
+        "subject": "FEDERAL MINNESOTA",
+        "chosenBy": "deterministic"
+      },
+      "verifiedAt": "2026-12-27T16:40:52.753Z",
+      "ranking": {
+        "id": "n1",
+        "subject": "Ship Traffic Resumes; Soo Sees Last Upbound Saltie of the Season",
+        "chosenBy": "deterministic",
+        "confidence": 1,
+        "reason": "ranked source records",
+        "candidates": [
+          {
+            "id": "n1",
+            "score": 102,
+            "subject": "Ship Traffic Resumes; Soo Sees Last Upbound Saltie of the Season"
+          },
+          {
+            "id": "v2",
+            "score": 90,
+            "subject": "ALGOMA MARINER"
+          },
+          {
+            "id": "v8",
+            "score": 87,
+            "subject": "FEDERAL MINNESOTA"
+          },
+          {
+            "id": "v30",
+            "score": 75,
+            "subject": "CAPT. HENRY JACKMAN"
+          },
+          {
+            "id": "v32",
+            "score": 75,
+            "subject": "ALBERT"
+          }
+        ]
+      }
+    },
+    "stories": [
+      {
+        "id": "v8",
+        "section": "Detroit",
+        "subject": "FEDERAL MINNESOTA",
+        "kind": "ships",
+        "ids": [
+          "v8",
+          "v24",
+          "v26",
+          "v30",
+          "v34"
+        ],
+        "checked": false,
+        "headline": "Capt. Henry Jackman opens a run of four downbound reports at the Dossin Museum in Detroit",
+        "deck": "Herbert C. Jackson and Joseph L. Block appeared between Capt. Henry Jackman and Federal Minnesota.",
+        "paragraphs": [
+          "Capt. Henry Jackman opened the sequence at 11:34 p.m. ET Dec. 26. Herbert C. Jackson appeared at the same point 179 minutes later, also downbound.",
+          "The next entry in the group was Joseph L. Block at 3:15 a.m. ET. The last was Federal Minnesota at 10:24 a.m. ET.",
+          "Capt. Henry Jackman also appeared in the previous edition. At 10:00 a.m. ET Dec. 26, the same name was listed downbound at Harbor Beach."
+        ]
+      },
+      {
+        "id": "v5",
+        "section": "Port Weller",
+        "subject": "ALGOMA BUFFALO",
+        "kind": "ships",
+        "ids": [
+          "v5",
+          "v7",
+          "v10",
+          "v20",
+          "v28"
+        ],
+        "checked": false,
+        "headline": "At Port Weller, Whitefish Bay and Algoma Buffalo both inbound",
+        "deck": "The two entries came 46 minutes apart.",
+        "paragraphs": [
+          "At 10:34 a.m. ET, Whitefish Bay was listed inbound at Port Weller.",
+          "The entry for Algoma Buffalo came at 11:20 a.m. ET.",
+          "Earlier, at 10:20 a.m. ET, CSL Tadoussac was listed outbound at Port Weller."
+        ]
+      }
+    ]
+  },
+  "generated_at": "2026-12-27T16:40:52.991Z",
+  "runLog": [
+    "[2026-12-27T16:40:50.513Z] Cron starting - Great Lakes Gazette daily run (2026-12-27)",
+    "[2026-12-27T16:40:52.634Z] Data fetched: 0 port reports, 5 news items",
+    "[2026-12-27T16:40:52.634Z] AIS: 7/7 source checks healthy, 6 ports with named passages",
+    "Lead chosen by deterministic: Ship Traffic Resumes; Soo Sees Last Upbound Saltie of the Season (n1); ranked source records",
+    "Local front page: writer unavailable or invalid",
+    "Verified local stories used",
+    "[2026-12-27T16:40:52.916Z] Fact-ledger edition verified: \"Capt. Henry Jackman opens a run of four downbound reports at the Dossin Museum in Detroit\" (Issue 57; lead chosen by deterministic)",
+    "[2026-12-27T16:40:52.991Z] Freighter Weekly attached: \"Six Weeks Left on the Lakes\" (2026-12-06)",
+    "[2026-12-27T16:40:52.993Z] Edition staged for authenticated GitHub Actions archival on 2026-12-27",
+    "[2026-12-27T16:40:56.350Z] Published FVF draft - https://wordpress.com/post/freighterviewfarms.com/2897",
+    "[2026-12-27T16:40:57.567Z] IndexNow submitted 7 affected URLs - HTTP 200"
+  ],
+  "freighterWeekly": {
+    "title": "Six Weeks Left on the Lakes",
+    "date": "2026-12-06",
+    "durationLabel": "about 6 minutes",
+    "description": "Soo Locks close January 15 and reopen March 25, the MacArthur Lock is down for repairs, and the thousand-footers are heading for winter layup.",
+    "audio": "https://chrisizworski.com/audio/freighter-weekly/2026-12-06-six-weeks-left-on-the-lakes.mp3",
+    "transcript": "https://chrisizworski.com/audio/freighter-weekly/2026-12-06-six-weeks-left-on-the-lakes-transcript.txt",
+    "listenUrl": "https://chrisizworski.com/great-lakes-freighter-tracking/"
+  },
+  "publication": {
+    "wordpress": {
+      "post_id": 2897,
+      "edit_url": "https://wordpress.com/post/freighterviewfarms.com/2897",
+      "status": "draft"
+    }
+  }
+}

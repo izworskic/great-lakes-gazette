@@ -113,8 +113,8 @@ export function buildIssuePage(date, issue, nav) {
   return `<!DOCTYPE html>
 <html lang="en"><head>
 ${headCommon()}
-<title>${esc(searchTitle)}</title>
-<meta name="description" content="${esc(summary)}">
+<title>${esc(searchTitle.includes(AUTHOR) ? searchTitle : searchTitle + " | " + AUTHOR)}</title>
+<meta name="description" content="${esc(summary.includes(AUTHOR) ? summary : AUTHOR + " reports on the Great Lakes. " + searchText(summary, 115))}">
 <meta name="author" content="${AUTHOR}">
 <meta name="keywords" content="Great Lakes shipping, vessel movements, Soo Locks, AIS tracking, NOAA water levels, ${esc(dateShort)}, Chris Izworski">
 <link rel="canonical" href="${SITE}/issue/${date}">
